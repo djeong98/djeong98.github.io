@@ -2,7 +2,7 @@
 ### ASTRO/PHYS 545: Cosmology — AI-assisted scientific reasoning
 
 **Term:** Fall 2026 | **Meetings:** Tue/Thu 10:35 – 11:50 am, 541 Davey | **Enrollment:** 8  
-**Instructor:** Donghui Jeong, 518 Davey, [djeong@psu.edu](mailto:djeong@psu.edu) · Office hours Tue/Thu [time]  
+**Instructor:** Donghui Jeong, 518 Davey, [djeong@psu.edu](mailto:djeong@psu.edu) · Office hours Tue 3:00 – 4:00 pm  
 **TA:** Tristan Weaver, [tsw5383@psu.edu](mailto:tsw5383@psu.edu) · Office hours Thu 3:00 – 4:00 pm and Fri 10:00 – 11:00 am, 441 Davey
 
 ---
