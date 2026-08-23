@@ -323,7 +323,7 @@ The instructor is away. Class meetings continue on the normal schedule, run by t
 
 **Weekly progress report to the TA**, who uses AI to triage completeness, conceptual problems, unstated assumptions, questionable claims, and next steps, and returns written feedback.
 
-**Nobody is expected to write a paper.** If a project turns into one later, so much the better, and it has happened. But fifteen weeks is not long enough for that to be the target, and aiming at it reliably produces less than aiming at one small result you can actually stand behind.
+**Nobody is expected to write a paper** (although it will be great!). If a project turns into one later, so much the better, and it has happened. But fifteen weeks is not long enough for that to be the target, and aiming at it reliably produces less than aiming at one small result you can actually stand behind.
 
 **The prototype is small by design.** Reproducing one published figure; a background or simple Boltzmann calculation; a toy parameter scan; reproducing an existing constraint; a simple likelihood; a numerical check of an analytic approximation; a small subset of public data.
 
