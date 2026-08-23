@@ -17,7 +17,7 @@ Three office hours cover the week. My Tuesday hour and Tristan's Thursday hour s
 
 Class time is not spent on lectures. You read, you solve eight problems a week, and in each meeting four of you work four of them at the blackboard while the rest of the room enhances what goes up there. Names are drawn on the spot, so you prepare all four every time. Use AI freely while you prepare; the blackboard establishes whether the work is yours.
 
-The parameters of cosmology are known to a per cent, and what most of them are made of is not known at all. This course is about the second thing, and about what it takes to work on it alongside a machine that is fast, tireless, and sometimes confidently wrong.
+The parameters of cosmology are known to a per cent, and what most of them are made of is not known at all. This course is about the ignorance rather than the precision, and about what it takes to work on it alongside a machine that is fast, tireless, and sometimes confidently wrong.
 
 The reasoning behind all of that, and how the term is graded, is in the syllabus. The slides from the first class cover the same ground faster.
 
