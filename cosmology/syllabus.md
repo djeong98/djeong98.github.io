@@ -29,6 +29,24 @@ We know the dark matter density to a per cent and we do not know what dark matte
 
 Each of these numbers is a statement about what the universe contains or how it began, and the reason to know it to three digits is that the third digit distinguishes between things that could be true. A parameter carried without that content is not knowledge of anything, and it is the part of the work an AI already does better than you.
 
+### What I am here for
+
+My aim for the term is that you leave able to command AI as a scientist: to point it at the right problem, to check what comes back, and to know when it is confidently wrong. Not to be its operator, and not to be its audience.
+
+### On being wrong in this room
+
+The format puts you at a blackboard in front of eleven other people, without notes, on a problem you may not have finished thinking about. You will be stuck there, publicly, more than once. That is not a side effect of the design; it is the design.
+
+What you can do at a blackboard is a trained capacity and not a fixed one. It improves with the specific practice of doing it badly first, and the discomfort of not yet being able to do something is largely what improving feels like from the inside. If you arrive with a settled picture of what you are and are not good at, this term will be unpleasant and you will learn less than the person beside you who arrived willing to be visibly wrong. Leave the fixed picture at the door. It was never accurate anyway.
+
+### Who evaluates you
+
+Not me, as far as I can arrange it. Evaluating your performance is the last thing I do here.
+
+Your written work is graded by the TA. The record I keep of the blackboard is a record and not a verdict, and it is handed over rather than applied.
+
+So when I take a line you have written and ask what it costs, nothing is at stake for your grade. I ask because that is the only way to find out what the line costs. Answer it the way you would answer a colleague.
+
 ## 2. Learning objectives
 
 By the end of the term you can:
@@ -358,6 +376,8 @@ A prototype that failed and is correctly diagnosed scores above a prototype that
 **Problem sets.** The interaction reflection carries the majority of the weight.
 
 **Final project.** Weighted across the week 11 brief, the prototype, and the capstone talk.
+
+**Who grades.** The TA does. Written work is marked by the TA against the criteria above, and the instructor's record of the blackboard is handed over rather than applied. The instructor's role in the room is to press the argument, not to score the person giving it (§1).
 
 ---
 
