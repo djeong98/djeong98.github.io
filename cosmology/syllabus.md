@@ -37,7 +37,7 @@ The figure is exact, which is why I use it. An army is fast, tireless and obedie
 
 ### On being wrong in this room
 
-The format puts you at a blackboard in front of eleven other people, on a problem you may not have finished thinking about. Bring your own solution up with you; nothing is gained by making you work from memory. What is being watched is whether you are reconstructing the argument or copying it. You will be stuck there, publicly, more than once. That is not a side effect of the design; it is the design.
+The format puts you at a blackboard in front of eleven other people, on a problem you may not have finished thinking about. Bring your own solution up with you. What is being watched is whether you are reconstructing the argument or copying it. You will be stuck there, publicly, more than once. That is not a side effect of the design; it is the design.
 
 What you can do at a blackboard is a trained capacity and not a fixed one. It improves with the specific practice of doing it badly first, and the discomfort of not yet being able to do something is largely what improving feels like from the inside. If you arrive with a settled picture of what you are and are not good at, this term will be unpleasant and you will learn less than the person beside you who arrived willing to be visibly wrong. Leave the fixed picture at the door. It was never accurate anyway.
 
