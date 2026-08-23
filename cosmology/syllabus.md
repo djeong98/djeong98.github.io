@@ -37,7 +37,7 @@ The figure is exact, which is why I use it. An army is fast, tireless and obedie
 
 ### On being wrong in this room
 
-The format puts you at a blackboard in front of eleven other people, on a problem you may not have finished thinking about. Bring your own solution up with you. What is being watched is whether you are reconstructing the argument or copying it. You will be stuck there, publicly, more than once. That is not a side effect of the design; it is the design.
+The format puts you at a blackboard in front of eleven classmates and me, on a problem you may not have finished thinking about. Bring your own solution up with you. What is being watched is whether you are reconstructing the argument or copying it. You will be stuck there, publicly, more than once. That is not a side effect of the design; it is the design.
 
 What you can do at a blackboard is a trained capacity and not a fixed one. It improves with the specific practice of doing it badly first, and the discomfort of not yet being able to do something is largely what improving feels like from the inside. If you arrive with a settled picture of what you are and are not good at, this term will be unpleasant and you will learn less than the person beside you who arrived willing to be visibly wrong. Leave the fixed picture at the door. It was never accurate anyway.
 
@@ -146,7 +146,7 @@ Nothing about where the difficulties lie. Naming a trap in the first five minute
 
 Synthesis is about the reasoning that happened in the room, not about the physics. If the physics was wrong, that belongs in the repair. A synthesis block that turns into a corrective lecture defeats the format. Ten minutes is the guard.
 
-Class time is the only resource that cannot be reproduced at a desk: twelve people and a blackboard in one room. Nothing that works equally well alone is scheduled into it.
+Class time is the only resource that cannot be reproduced at a desk: twelve of you, me, and a blackboard in one room. Nothing that works equally well alone is scheduled into it.
 
 ### Roles
 
