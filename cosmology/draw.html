@@ -85,7 +85,8 @@ textarea{width:100%;min-height:180px;font-family:ui-monospace,SFMono-Regular,Men
 
 .record{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.8rem;
   background:var(--cream);border-radius:7px;padding:.75rem .85rem;
-  white-space:pre-wrap;word-break:break-word;min-height:64px;color:var(--ink-deep)}
+  white-space:pre-wrap;word-break:break-word;min-height:64px;max-height:220px;
+  overflow-y:auto;color:var(--ink-deep);line-height:1.9}
 .privacy{margin-top:2rem;padding:1rem 1.2rem;border-left:3px solid var(--coral);
   background:#fff;border-radius:0 8px 8px 0;font-size:.85rem;color:var(--muted)}
 .privacy strong{color:var(--ink)}
@@ -132,8 +133,11 @@ textarea{width:100%;min-height:180px;font-family:ui-monospace,SFMono-Regular,Men
     <div class="panel">
       <h2>For the spreadsheet</h2>
       <div class="record" id="record">Nothing drawn yet.</div>
-      <button id="copyBtn" style="margin-top:.8rem">Copy</button>
-      <p class="hint" style="margin-top:.6rem">Tab separated: date, then the four names in problem order. Pastes straight into five columns.</p>
+      <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem">
+        <button id="copyBtn">Copy all</button>
+        <button id="clearLogBtn">Clear log</button>
+      </div>
+      <p class="hint" style="margin-top:.6rem">Every draw is added here and kept until you clear it. Tab separated: date, then the four names in problem order, so it pastes straight into five columns.</p>
       <h2 style="margin-top:1.6rem">Times drawn</h2>
       <p class="hint">Counts are shown beside each name. Pure random draws are uneven; this is only so you can see it, not so you can correct it.</p>
       <button id="resetCountsBtn" style="margin-top:.8rem">Reset counts</button>
@@ -150,19 +154,21 @@ textarea{width:100%;min-height:180px;font-family:ui-monospace,SFMono-Regular,Men
 
 <script>
 (function(){
-  var KEY='a545.roster', CKEY='a545.counts';
-  var names=[], counts={}, out={};
+  var KEY='a545.roster', CKEY='a545.counts', LKEY='a545.log';
+  var names=[], counts={}, out={}, log=[];
 
   function load(){
     try{
       names=JSON.parse(localStorage.getItem(KEY)||'[]');
       counts=JSON.parse(localStorage.getItem(CKEY)||'{}');
-    }catch(e){ names=[]; counts={}; }
+      log=JSON.parse(localStorage.getItem(LKEY)||'[]');
+    }catch(e){ names=[]; counts={}; log=[]; }
   }
   function save(){
     try{
       localStorage.setItem(KEY,JSON.stringify(names));
       localStorage.setItem(CKEY,JSON.stringify(counts));
+      localStorage.setItem(LKEY,JSON.stringify(log));
     }catch(e){}
   }
 
@@ -185,6 +191,11 @@ textarea{width:100%;min-height:180px;font-family:ui-monospace,SFMono-Regular,Men
       slotsEl.appendChild(d);
     }
   }
+  function renderLog(){
+    recEl.textContent = log.length ? log.join('\n') : 'Nothing drawn yet.';
+    recEl.scrollTop = recEl.scrollHeight;
+  }
+
   function escape_(s){ var d=document.createElement('div'); d.textContent=s; return d.innerHTML; }
 
   function renderRoster(){
@@ -240,13 +251,14 @@ textarea{width:100%;min-height:180px;font-family:ui-monospace,SFMono-Regular,Men
     save(); renderSlots(picks); renderRoster(); updateHint();
     var d=new Date(), pad=function(x){return (x<10?'0':'')+x;};
     var stamp=d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
-    recEl.textContent=stamp+'\t'+picks.join('\t');
+    log.push(stamp+'\t'+picks.join('\t'));
+    save(); renderLog();
     noteEl.textContent='Drawn '+stamp+'. Every draw is independent of the last.';
   }
 
   drawBtn.addEventListener('click',draw);
   document.getElementById('clearBtn').addEventListener('click',function(){
-    renderSlots(null); recEl.textContent='Nothing drawn yet.';
+    renderSlots(null);
     noteEl.textContent=names.length?'Ready.':'Paste the roster below, then draw.';
   });
   document.getElementById('saveBtn').addEventListener('click',function(){
@@ -255,20 +267,26 @@ textarea{width:100%;min-height:180px;font-family:ui-monospace,SFMono-Regular,Men
     out={}; save(); renderRoster(); updateHint();
     noteEl.textContent=names.length+' on the roster. Ready.';
   });
+  document.getElementById('clearLogBtn').addEventListener('click',function(){
+    if(!log.length) return;
+    if(!confirm('Clear the draw log? The counts beside each name are kept.')) return;
+    log=[]; save(); renderLog();
+  });
   document.getElementById('copyBtn').addEventListener('click',function(){
-    var t=recEl.textContent;
+    var t=log.join('\n');
+    if(!t) return;
     if(navigator.clipboard) navigator.clipboard.writeText(t);
     else { var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta);
            ta.select(); document.execCommand('copy'); document.body.removeChild(ta); }
     this.textContent='Copied'; var b=this;
-    setTimeout(function(){ b.textContent='Copy'; },1200);
+    setTimeout(function(){ b.textContent='Copy all'; },1200);
   });
   document.getElementById('resetCountsBtn').addEventListener('click',function(){
     if(!confirm('Reset all draw counts to zero?')) return;
     counts={}; save(); renderRoster();
   });
 
-  load(); renderSlots(null); renderRoster(); updateHint();
+  load(); renderSlots(null); renderRoster(); renderLog(); updateHint();
   if(names.length) noteEl.textContent=names.length+' on the roster. Ready.';
 })();
 </script>
