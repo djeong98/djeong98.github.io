@@ -8,7 +8,7 @@
 <p><strong>Office hours</strong> Tue/Thu [time]</p>
 <p><strong>Teaching assistant</strong> Tristan Weaver · <a href="mailto:tsw5383@psu.edu">tsw5383@psu.edu</a></p>
 <p><strong>TA office hours</strong> Thu 3:00 – 4:00 pm · Fri 10:00 – 11:00 am · TA office, 441 Davey</p>
-<p><strong>Canvas</strong> <a href="https://psu.instructure.com/">psu.instructure.com</a></p>
+<p><strong>Canvas</strong> <a href="https://psu.instructure.com/courses/2471916">psu.instructure.com/courses/2471916</a></p>
 </div>
 
 This is not a lecture course with AI added to it. The premise is that AI systems now produce cosmology derivations, code, and literature summaries of high apparent quality, and that the scarce skill is no longer generating such material but judging whether it is correct.

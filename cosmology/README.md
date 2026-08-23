@@ -30,4 +30,4 @@ nav highlights the current page from a metadata flag set in `build.sh`.
   them. To point the Teaching page at this site rather than at
   `sites.psu.edu/cosmology`, change the entry in that JSON and re-run the
   parent build.
-- Remaining placeholder: the Canvas course link in `index.md`.
+- Remaining placeholder: the instructor's office hours in `index.md` and `syllabus.md`.
