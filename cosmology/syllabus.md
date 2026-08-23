@@ -178,10 +178,6 @@ Nobody at this blackboard is defending anything. The room is working out togethe
 
 The final version carries its own history: changes marked or shown as a diff, with two or three sentences on what was wrong and why you had not caught it. That history is the graded part.
 
-Two or three times in the term the repair is done in class instead, with the instructor watching. What you ask AI immediately after being told an assumption of yours is wrong is the subject of this course, and it is not visible in a submitted file.
-
-I photograph the board at the end of each class and post it to Canvas. The four segments fill it left to right into one argument, so a single frame holds the session, including the place where it broke. By the end of the term that is eighty problems worked and defended by the people who solved them.
-
 ---
 
 ## 5. Week 1: orientation
@@ -282,7 +278,7 @@ Your project topic, settled at the end of week 9, need not come from this list, 
 
 ### The four segments
 
-The board accumulates into a map. Segment 1 writes the claim at the centre; segment 2 draws the arrows from what was measured to what was inferred; segment 3 marks which of those arrows are contested; segment 4 marks what would cut them. The photograph at the end is the map.
+The board accumulates into a map. Segment 1 writes the claim at the centre; segment 2 draws the arrows from what was measured to what was inferred; segment 3 marks which of those arrows are contested; segment 4 marks what would cut them. I photograph the board at the end and post it to Canvas; that photograph is the map, and there is no other copy of it.
 
 1. **The claim.** What does this subject assert about the universe, stated as a physical proposition that could be false. A number stands behind it; say what the number is a statement about and what its precision buys.
 
