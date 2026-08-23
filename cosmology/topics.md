@@ -19,7 +19,7 @@ The only week the instructor lectures.
 
 Review of physics: elementary particles and their fundamental interactions. Unit systems: natural, Planck and astronomical units. Index notation. Basic observational properties of our universe.
 
-Conventions fixed here are used for fifteen weeks: $\hbar=c=k_B=1$ and how to restore them, the relation between $m_{\rm pl}$ and the reduced $M_{\rm Pl}$, the signature, and the sign conventions for the curvature tensors. Sign errors later in the term are traced back to this list.
+The conventions fixed here are used for fifteen weeks, and sign errors later in the term are traced back to this list.
 
 ### Objectives
 
@@ -32,7 +32,7 @@ Conventions fixed here are used for fifteen weeks: $\hbar=c=k_B=1$ and how to re
 
 ## Weeks 2–6: Foundation
 
-One topic per week across both meetings. Tuesday establishes the setup and the core derivation; Thursday extends and interprets it. Eight problems a week, four per meeting.
+One topic per week across both meetings, eight problems a week, four per meeting.
 
 | Week | Topic | |
 |---|---|---|
@@ -123,7 +123,7 @@ Each session builds a map on the blackboard in four segments: the claim, the mea
 
 ## Weeks 10–11: Project clinic and prototype
 
-The instructor is away. Meetings continue on the normal schedule with the TA moderating. You arrive with the research question approved at the end of week 9 and you leave with a prototype.
+The instructor is away. Meetings continue on the normal schedule with the TA moderating, and you leave these two weeks with a prototype.
 
 ## Weeks 14–15: Capstone symposium
 

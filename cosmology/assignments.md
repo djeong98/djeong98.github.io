@@ -22,7 +22,7 @@ In the foundation weeks there are eight problems, four for Tuesday and four for 
 | Thursday to Friday | Repair what Thursday exposed |
 | Friday | Final version due |
 
-Monday's deadline is for the written solution. Being able to stand at a blackboard and produce it is separate work, and it happens in the days before each class: solved once, digested twice.
+Monday's deadline is for the written solution; standing at a board and producing it is separate work, and it happens in the days before each class.
 
 In the map weeks there is one subject per session rather than one topic per week, so there are two of everything: maps due Monday noon and Wednesday noon, both final versions due Friday.
 
@@ -40,7 +40,7 @@ These two lines are where your judgment rather than your output is visible, and 
 
 The final version carries its own history: changes marked or shown as a diff, with two or three sentences on what was wrong and why you had not caught it.
 
-That history is the graded part. Correctness in the final version is a floor and not the grade: by then you have watched the material worked twice at a blackboard. A solution that was wrong and correctly diagnosed scores above one that was right and unexamined.
+That history is the graded part, and the criteria are in §10 of the syllabus.
 
 ## Problem sets
 
