@@ -19,7 +19,7 @@ The course trains one loop, repeatedly:
 
 In the first six weeks you apply it to problems whose answers are known. In the project that runs through the second half of the term, you apply it to a question nobody has answered.
 
-Class time is not spent on lectures. You read, you solve eight problems a week, and in each meeting four of you work them at the blackboard while the rest take them apart. Use AI freely while you prepare; the blackboard is where it is established whether the work is yours.
+Class time is not spent on lectures. You read, you solve eight problems a week, and in each meeting four of you work them at the blackboard while the rest of the room enhances what goes up there. Use AI freely while you prepare; the blackboard is where it is established whether the work is yours.
 
 The three office hours cover the week. Tuesday and Thursday afternoons sit a few hours after each class, while whatever broke at the board is still fresh, and Friday morning is before the final version is due. Tristan also takes drop-ins, with or without an appointment.
 

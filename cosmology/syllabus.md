@@ -132,25 +132,27 @@ Class time is the only resource that cannot be reproduced at a desk: twelve peop
 
 ### Roles
 
-Four names are drawn at the start of every class, one to each segment. Everyone else challenges. There is no assigned challenger, no alternate and no rota: if you see the weak step, say so.
+Four names are drawn at the start of every class, one to each segment. Everyone else enhances what goes on the board. There is no assigned challenger, no alternate and no rota: if you see something, say it.
 
 The draw is random and it is made in the room. Each draw is independent: taking the board on Tuesday does not remove you from Thursday's draw, and it is possible to be drawn twice in a week or not at all for three. With twelve of you the chance is one in three on any given day, and you do not know which of the four problems you would get. So you prepare all four, every time.
 
 **Presenter.** You reproduce the argument at the blackboard, state where each assumption enters, and mark what remains unresolved in your own understanding.
 
-**Everyone else.** Three things earn a mark.
+**Everyone else.** Your job is to enhance what is on the board. Three kinds count.
 
-- **Locating a weakness.** An assumption that was used and not stated, a step that does not follow, a result quoted where it does not apply.
-- **Picking up a stalled derivation.** Continuing where the presenter stopped.
-- **Adding what the presenter did not have.** A different route to the same place, a connection to something from another week, a physical reading of a step that had been only algebra.
+- **Securing it.** Naming an assumption that was used and not stated, a step that does not follow, a result quoted outside the range where it holds.
+- **Continuing it.** Picking up the derivation where the presenter stopped.
+- **Widening it.** A different route to the same place, a connection to something from another week, a physical reading of a step that had been only algebra.
 
-The third is worth as much as the first. With twelve of you there are usually two or three ways through a problem, and a segment that surfaces them is worth more than one that does not. A question that asks for repetition is none of the three.
+The third is worth as much as the first. With twelve of you there are usually two or three ways through a problem, and a segment that surfaces them is worth more than one that does not.
 
-**The record.** Presenting and contributing are recorded class by class: a circle for taking the board, a check for any of the three above. Participation is 30% of the grade (§10), and this is what it consists of. Nobody is asked to speak on a schedule. The accounting is simply not hidden from you.
+Nobody at this blackboard is defending anything. The room is working out together whether the argument holds, and the presenter is the one who happens to be holding the chalk. A question that asks for repetition enhances nothing.
+
+**The record.** Presenting and enhancing are recorded class by class: a circle for taking the board, a check for any of the three above. Participation is 30% of the grade (§10), and this is what it consists of. Nobody is asked to speak on a schedule. The accounting is simply not hidden from you.
 
 **Instructor.** The instructor takes an apparently harmless line and asks what it costs: Is this true, or true under an assumption you did not state? Is this a physical statement or a coordinate statement? Does it survive outside matter domination? Where exactly did general relativity enter?
 
-**Getting stuck is course material, not failure.** When a presenter stalls: 30 seconds alone, then the floor, then the instructor. Picking up someone else's stalled derivation is the most valuable contribution available in this room and it is marked as one. The point at which the argument broke is recorded and becomes the starting point of that week's repair.
+**Getting stuck is course material, not failure.** When a presenter stalls: 30 seconds alone, then the floor, then the instructor. Picking up someone else's stalled derivation is among the most valuable things anyone does in this room, and it is marked as one. The point at which the argument broke is recorded and becomes the starting point of that week's repair.
 
 ### After class
 
@@ -351,7 +353,7 @@ A prototype that failed and is correctly diagnosed scores above a prototype that
 
 **Weekly work.** Correctness in the final version is a floor, and by then everyone should reach it: you have watched the material worked twice at a blackboard. The grade is carried by the repair record and by the two lines written without AI. A solution that was wrong and correctly diagnosed scores above one that was right and unexamined.
 
-**Participation.** Board segments are assessed on three axes: what you chose to put on the board, whether you reproduced the argument or transcribed it, and how you handled the questions. Errors made and worked through at the board are not penalised. Reciting a memorised solution is. Contributions from the floor are assessed on whether they did one of the three things in §4, not on how often you spoke. Attendance credit (§11) enters here.
+**Participation.** Board segments are assessed on three axes: what you chose to put on the board, whether you reproduced the argument or transcribed it, and how you handled the questions. Errors made and worked through at the board are not penalised. Reciting a memorised solution is. Enhancements from the floor are assessed on whether they did one of the three things in §4, not on how often you spoke. Attendance credit (§11) enters here.
 
 **Problem sets.** The interaction reflection carries the majority of the weight.
 
@@ -361,11 +363,11 @@ A prototype that failed and is correctly diagnosed scores above a prototype that
 
 ## 11. Attendance
 
-This course is student presentation and challenge. Attendance is not encouraged; it is required. If you are not in the room you are not in the draw, you are not contributing, and neither shows up in the record. Both halves of the participation grade are earned here and nowhere else.
+This course is student presentation and challenge. Attendance is not encouraged; it is required. If you are not in the room you are not in the draw and you are enhancing nothing, and neither shows up in the record. Both halves of the participation grade are earned here and nowhere else.
 
 **Attendance credit.** Every student begins the term with full attendance credit. If you are absent and the draw assigns you a problem, you lose one credit. Absence on a day you were not drawn carries no deduction, because the class absorbed it.
 
-**Covering a missing presenter.** The segment goes to whoever takes it, and they get the circle. Nobody in this room is ever unprepared for a problem: everyone prepares all four, so stepping in costs you an expectation, not a night of work.
+**Covering a missing presenter.** The segment goes to whoever picks it up, and they get the circle. Nobody in this room is ever unprepared for a problem: everyone prepares all four, so stepping in costs you an expectation, not a night of work.
 
 **Arranged absence.** Notify the instructor before the Monday deadline and you are removed from the draw. No credit is lost, and you owe one additional presenter slot later in the term. Illness, research travel and comparable obligations are arranged absences: the distinction is notice, not justification.
 
