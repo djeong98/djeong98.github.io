@@ -83,7 +83,7 @@ Every class from week 2 onward runs the same structure. It does not change betwe
 
 ### Before class
 
-You read the assigned material and you solve problems. In the foundation weeks the material is the course lecture notes, which are correct and complete; nothing is gained by writing them again. In the map weeks it is a bounded set of papers. No textbook is assigned, though you should own one (§14).
+You read the assigned material and you solve problems. In the foundation weeks the material is the course lecture notes, which are the reference for the term; nothing is gained by writing them again. In the map weeks it is a bounded set of papers. No textbook is assigned, though you should own one (§14).
 
 The instructor distributes, one week ahead: the topic and its reading, eight problems (four for Tuesday and four for Thursday), and any additional references.
 
