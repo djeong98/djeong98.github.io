@@ -180,7 +180,7 @@ The final version carries its own history: changes marked or shown as a diff, wi
 
 Two or three times in the term the repair is done in class instead, with the instructor watching. What you ask AI immediately after being told an assumption of yours is wrong is the subject of this course, and it is not visible in a submitted file.
 
-The board is photographed each session and archived. By the end of the term the class holds a worked record of roughly a hundred and twenty problems, presented and defended by the people who solved them.
+I photograph the board at the end of each class and post it to Canvas. The four segments fill it left to right into one argument, so a single frame holds the session, including the place where it broke. By the end of the term that is eighty problems worked and defended by the people who solved them.
 
 ---
 
