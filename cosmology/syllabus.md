@@ -109,7 +109,7 @@ These two lines are where your judgment rather than your output is visible, and 
 | | |
 |---|---|
 | **Orientation** | 5 min |
-| **Board segment** (×4, 15 min each) | 8 min presenter; 3 min designated challenger; 4 min instructor |
+| **Board segment** (×4, 15 min each) | 8 min at the board; 3 min from the floor; 4 min instructor |
 | **Synthesis** | 10 min |
 
 The four problems of a session are not independent. They are one argument cut into four segments, so each takes the previous one's result as input and the blackboard fills left to right into a single complete structure. Thursday's first segment takes Tuesday's last result.
