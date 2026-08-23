@@ -1,7 +1,7 @@
 # Syllabus
 ### ASTRO/PHYS 545 Cosmology · AI-assisted scientific reasoning
 
-**Term:** Fall 2026 | **Meetings:** Tue/Thu 10:35 – 11:50 am, 541 Davey | **Enrollment:** 12  
+**Term:** Fall 2026 | **Meetings:** Tue/Thu 10:35 – 11:50 am, 541 Davey  
 **Instructor:** Donghui Jeong, 518 Davey, [djeong@psu.edu](mailto:djeong@psu.edu) · Office hours Tue 3:00 – 4:00 pm, or [by appointment](https://tinyurl.com/meetingdjeong)  
 **TA:** Tristan Weaver, [tsw5383@psu.edu](mailto:tsw5383@psu.edu) · Office hours Thu 3:00 – 4:00 pm and Fri 10:00 – 11:00 am, 441 Davey
 
@@ -37,7 +37,7 @@ The figure is exact, which is why I use it. An army is fast, tireless and obedie
 
 ### On being wrong in this room
 
-The format puts you at a blackboard in front of eleven classmates and me, on a problem you may not have finished thinking about. Bring your own solution up with you. What is being watched is whether you are reconstructing the argument or copying it. You will be stuck there, publicly, more than once. That is not a side effect of the design; it is the design.
+The format puts you at a blackboard in front of the whole class and me, on a problem you may not have finished thinking about. Bring your own solution up with you. What is being watched is whether you are reconstructing the argument or copying it. You will be stuck there, publicly, more than once. That is not a side effect of the design; it is the design.
 
 What you can do at a blackboard is a trained capacity and not a fixed one. It improves with the specific practice of doing it badly first, and the discomfort of not yet being able to do something is largely what improving feels like from the inside. If you arrive with a settled picture of what you are and are not good at, this term will be unpleasant and you will learn less than the person beside you who arrived willing to be visibly wrong. Leave the fixed picture at the door. It was never accurate anyway.
 
@@ -114,7 +114,7 @@ Monday's deadline is for the written solution. Being able to stand at a blackboa
 
 **Two lines are written without AI**, one at each end of the submission. In the map weeks they attach to each map rather than to the week.
 
-*Opening:* the point in your solutions you were least able to verify. Twelve such lines take two minutes to read and show the instructor, before anyone reaches the board, where the class is collectively unsteady; that is where the stress test is aimed.
+*Opening:* the point in your solutions you were least able to verify. A class's worth of these takes a couple of minutes to read and shows the instructor, before anyone reaches the board, where the class is collectively unsteady; that is where the stress test is aimed.
 
 *Closing:* where AI was wrong, incomplete, or confidently vague this week, and how you found out. If it was not, say so; that claim is testable at the board. If you worked some problems without AI, note which.
 
@@ -142,17 +142,17 @@ The four problems of a session are not independent. They are one argument cut in
 
 Nothing about where the difficulties lie. Naming a trap in the first five minutes retires the segment built around it.
 
-**Synthesis.** Three things, briefly: which of today's statements are physical and which are choices; where the class was collectively wrong, which the instructor can see from twelve opening lines and one blackboard and nobody else can; and where this appears in research.
+**Synthesis.** Three things, briefly: which of today's statements are physical and which are choices; where the class was collectively wrong, which the instructor can see from a set of opening lines and one blackboard and nobody else can; and where this appears in research.
 
 Synthesis is about the reasoning that happened in the room, not about the physics. If the physics was wrong, that belongs in the repair. A synthesis block that turns into a corrective lecture defeats the format. Ten minutes is the guard.
 
-Class time is the only resource that cannot be reproduced at a desk: twelve of you, me, and a blackboard in one room. Nothing that works equally well alone is scheduled into it.
+Class time is the only resource that cannot be reproduced at a desk: all of us and a blackboard in one room. Nothing that works equally well alone is scheduled into it.
 
 ### Roles
 
 Four names are drawn at the start of every class, one to each segment. Everyone else enhances what goes on the board. There is no assigned challenger, no alternate and no rota: if you see something, say it.
 
-The draw is random and it is made in the room. Each draw is independent: taking the board on Tuesday does not remove you from Thursday's draw, and it is possible to be drawn twice in a week or not at all for three. With twelve of you the chance is one in three on any given day, and you do not know which of the four you get. So you prepare all four, every time.
+The draw is random and it is made in the room. Each draw is independent: taking the board on Tuesday does not remove you from Thursday's draw, and it is possible to be drawn twice in a week or not at all for three. Four names out of a class this size is not long odds, and you do not know which of the four problems you get. So you prepare all four, every time.
 
 **Presenter.** You reproduce the argument at the blackboard, state where each assumption enters, and mark what remains unresolved in your own understanding.
 
@@ -162,7 +162,7 @@ The draw is random and it is made in the room. Each draw is independent: taking 
 - **Continuing it.** Picking up the derivation where the presenter stopped.
 - **Widening it.** A different route to the same place, a connection to something from another week, a physical reading of a step that had been only algebra.
 
-The third is worth as much as the first. With twelve of you there are usually two or three ways through a problem, and a segment that surfaces them is worth more than one that does not.
+The third is worth as much as the first. In a class this size there are usually two or three ways through a problem, and a segment that surfaces them is worth more than one that does not.
 
 Nobody at this blackboard is defending anything. The room is working out together whether the argument holds, and the presenter is the one who happens to be holding the chalk. A question that asks for repetition enhances nothing.
 
@@ -315,7 +315,7 @@ The failure mode of this phase is not error but fabrication. AI produces fluent 
 
 The instructor is away. Class meetings continue on the normal schedule, run by the students with the TA moderating. You arrive with the research question approved at the end of week 9 and you leave with a prototype.
 
-**Clinic sessions (4 meetings).** Three students per session, about twenty-five minutes each, put their question and prototype plan on the board while the other nine challenge. Every student is on the board once. The format is the one practised for nine weeks and it runs without the instructor.
+**Clinic sessions (4 meetings).** The class divides across the four meetings, roughly twenty-five minutes each, and you put your question and prototype plan on the board while everyone else challenges. Every student is on the board once. The format is the one practised for nine weeks and it runs without the instructor.
 
 **Weekly progress report to the TA**, who uses AI to triage completeness, conceptual problems, unstated assumptions, questionable claims, and next steps, and returns written feedback.
 
@@ -341,7 +341,7 @@ Item 2 is load-bearing. Two weeks with a research topic and an AI reliably produ
 
 ## 9. Weeks 14–15: Capstone symposium
 
-Four sessions, twelve talks. 15 minutes presentation, 10 minutes questions.
+Four sessions, one talk each. Fifteen minutes and ten of questions, adjusted to the final enrolment.
 
 The talk is not judged on how much you produced. It is judged on whether it is a research talk:
 
