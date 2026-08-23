@@ -4,8 +4,8 @@
 
 <div class="factbox">
 <p><strong>Instructor</strong> Prof. Donghui Jeong · 518 Davey · <a href="mailto:djeong@psu.edu">djeong@psu.edu</a></p>
-<p><strong>Class hours</strong> Tue/Thu 9:05 – 10:20 am · Rm 541 Davey</p>
-<p><strong>Office hours</strong> Tue/Thu 10:20 – 11:00 am</p>
+<p><strong>Class hours</strong> Tue/Thu 10:35 – 11:50 am · Rm 541 Davey</p>
+<p><strong>Office hours</strong> Tue/Thu [time]</p>
 <p><strong>Teaching assistant</strong> Tristan Weaver · <a href="mailto:tsw5383@psu.edu">tsw5383@psu.edu</a></p>
 <p><strong>TA office hours</strong> Thu 3:00 – 4:00 pm · Fri 10:00 – 11:00 am · TA office, 441 Davey</p>
 <p><strong>Canvas</strong> <a href="https://psu.instructure.com/">psu.instructure.com</a></p>
