@@ -132,12 +132,15 @@ textarea{width:100%;min-height:180px;font-family:ui-monospace,SFMono-Regular,Men
 
     <div class="panel">
       <h2>For the spreadsheet</h2>
-      <div class="record" id="record">Nothing drawn yet.</div>
-      <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem">
-        <button id="copyBtn">Copy all</button>
-        <button id="clearLogBtn">Clear log</button>
-      </div>
-      <p class="hint" style="margin-top:.6rem">Every draw is added here and kept until you clear it. Tab separated: date, then the four names in problem order, so it pastes straight into five columns.</p>
+      <details id="logBox">
+        <summary class="hint" style="cursor:pointer">Show the draw log <span id="logCount"></span></summary>
+        <div class="record" id="record" style="margin-top:.7rem">Nothing drawn yet.</div>
+        <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem">
+          <button id="copyBtn">Copy all</button>
+          <button id="clearLogBtn">Clear log</button>
+        </div>
+      </details>
+      <p class="hint" style="margin-top:.6rem">Kept closed so the log is not on screen when the draw is projected. Every draw is added and kept until you clear it. Tab separated, so it pastes straight into five columns.</p>
       <h2 style="margin-top:1.6rem">Times drawn</h2>
       <p class="hint">Counts are shown beside each name. Pure random draws are uneven; this is only so you can see it, not so you can correct it.</p>
       <button id="resetCountsBtn" style="margin-top:.8rem">Reset counts</button>
@@ -145,10 +148,11 @@ textarea{width:100%;min-height:180px;font-family:ui-monospace,SFMono-Regular,Men
   </div>
 
   <div class="privacy">
-    <strong>Names never leave this browser.</strong> The roster and the counts are kept in this
-    browser's local storage. Nothing is sent anywhere and nothing is stored in the site's
-    repository, so the page can sit on a public site without publishing a class list. Open it on a
-    different machine and it is empty.
+    <strong>Names never leave this browser.</strong> The roster, the log and the counts are kept in
+    this browser's local storage. Nothing is sent anywhere and nothing is stored in the site's
+    repository, so the page can sit on a public site without publishing a class list. Anyone else
+    who opens this URL gets the same page with an empty roster; there is no shared state to see.
+    The one real exposure is the screen itself, which is why the log stays closed until you open it.
   </div>
 </main>
 
@@ -194,6 +198,8 @@ textarea{width:100%;min-height:180px;font-family:ui-monospace,SFMono-Regular,Men
   function renderLog(){
     recEl.textContent = log.length ? log.join('\n') : 'Nothing drawn yet.';
     recEl.scrollTop = recEl.scrollHeight;
+    var c=document.getElementById('logCount');
+    if(c) c.textContent = log.length ? '('+log.length+')' : '';
   }
 
   function escape_(s){ var d=document.createElement('div'); d.textContent=s; return d.innerHTML; }
