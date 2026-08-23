@@ -133,6 +133,7 @@ textarea{width:100%;min-height:180px;font-family:ui-monospace,SFMono-Regular,Men
       <h2>For the spreadsheet</h2>
       <div class="record" id="record">Nothing drawn yet.</div>
       <button id="copyBtn" style="margin-top:.8rem">Copy</button>
+      <p class="hint" style="margin-top:.6rem">Tab separated: date, then the four names in problem order. Pastes straight into five columns.</p>
       <h2 style="margin-top:1.6rem">Times drawn</h2>
       <p class="hint">Counts are shown beside each name. Pure random draws are uneven; this is only so you can see it, not so you can correct it.</p>
       <button id="resetCountsBtn" style="margin-top:.8rem">Reset counts</button>
@@ -239,7 +240,7 @@ textarea{width:100%;min-height:180px;font-family:ui-monospace,SFMono-Regular,Men
     save(); renderSlots(picks); renderRoster(); updateHint();
     var d=new Date(), pad=function(x){return (x<10?'0':'')+x;};
     var stamp=d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
-    recEl.textContent=stamp+'\t'+picks.map(function(n,i){return 'Q'+(i+1)+': '+n;}).join('\t');
+    recEl.textContent=stamp+'\t'+picks.join('\t');
     noteEl.textContent='Drawn '+stamp+'. Every draw is independent of the last.';
   }
 
