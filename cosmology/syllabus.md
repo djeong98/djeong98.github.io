@@ -87,7 +87,7 @@ You read the assigned material and you solve problems. In the foundation weeks t
 
 The instructor distributes, one week ahead: the topic and its reading, eight problems (four for Tuesday and four for Thursday), and any additional references.
 
-**One submission per week, due Monday at noon.** It covers all eight problems. Submissions are timestamped, and the instructor reads the opening lines before Tuesday.
+**Two submissions a week.** Solutions to all eight problems are due Monday at noon, and the final version, carrying its repair history, is due Friday. Both are timestamped, and the instructor reads the opening lines before Tuesday.
 
 Monday's deadline is for the written solution. Being able to stand at a blackboard and produce it is separate work, and it happens in the days before each class: solved once, digested twice.
 
