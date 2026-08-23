@@ -17,7 +17,7 @@ The course trains one loop, repeatedly:
 
 > Think → Ask AI → Inspect → Challenge → Verify → Revise → Synthesize → Ask the next question.
 
-In the first six weeks you apply it to problems whose answers are known. In the project that runs through the second half of the term, you apply it to a question nobody has answered.
+The loop runs three times over, on material that is progressively less well defined. In the first six weeks you apply it to problems whose answers are known. In the middle of the term you use it to explore the knowledge space of cosmology and chart it: what is claimed, on what evidence, and where the settled part runs out. In the project you apply it to a question nobody has answered.
 
 Class time is not spent on lectures. You read, you solve eight problems a week, and in each meeting four of you work them at the blackboard while the rest of the room enhances what goes up there. Use AI freely while you prepare; the blackboard is where it is established whether the work is yours.
 
