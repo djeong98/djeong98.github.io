@@ -15,7 +15,7 @@ The course trains one loop, repeatedly:
 
 > Think → Ask AI → Inspect → Challenge → Verify → Revise → Synthesize → Ask the next question.
 
-The loop runs three times over, on material that is progressively less well defined. In the first six weeks you apply it to problems whose answers are known. In the middle of the term you use it to explore the knowledge space of cosmology and chart it: what is claimed, on what evidence, and where the settled part runs out. In the project you take one small corner of that space, chosen by you, and map it in depth: far enough in to see exactly where the charted part ends, and then one step past it.
+The loop runs three times over, on material that is progressively less well defined. In weeks 2 through 6 you apply it to problems whose answers are known. In the middle of the term you use it to explore the knowledge space of cosmology and chart it: what is claimed, on what evidence, and where the settled part runs out. In the project you take one small corner of that space, chosen by you, and map it in depth: far enough in to see exactly where the charted part ends, and then one step past it.
 
 Use AI freely; it is encouraged and unrestricted (§12). Whatever route you take, you are expected to defend at a blackboard anything that appears in work you submit under your name.
 
