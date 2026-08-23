@@ -134,7 +134,7 @@ Class time is the only resource that cannot be reproduced at a desk: twelve peop
 
 Four names are drawn at the start of every class, one to each segment. Everyone else challenges. There is no assigned challenger, no alternate and no rota: if you see the weak step, say so.
 
-The draw is random and it is made in the room. With twelve of you the chance of taking the board on any given day is one in three, and you do not know which of the four problems you would get. So you prepare all four, every time.
+The draw is random and it is made in the room. Each draw is independent: taking the board on Tuesday does not remove you from Thursday's draw, and it is possible to be drawn twice in a week or not at all for three. With twelve of you the chance is one in three on any given day, and you do not know which of the four problems you would get. So you prepare all four, every time.
 
 **Presenter.** You reproduce the argument at the blackboard, state where each assumption enters, and mark what remains unresolved in your own understanding.
 
