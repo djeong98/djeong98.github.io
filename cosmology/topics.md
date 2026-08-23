@@ -127,7 +127,7 @@ The instructor is away. Meetings continue on the normal schedule with the TA mod
 
 ## Weeks 14–15: Capstone symposium
 
-Four sessions, eight talks. Twenty minutes and fifteen minutes of questions each.
+Four sessions, twelve talks. Fifteen minutes and ten minutes of questions each.
 
 ### Objectives
 

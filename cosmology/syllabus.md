@@ -1,8 +1,8 @@
 # Syllabus
 ### ASTRO/PHYS 545: Cosmology — AI-assisted scientific reasoning
 
-**Term:** Fall 2026 | **Meetings:** Tue/Thu 10:35 – 11:50 am, 541 Davey | **Enrollment:** 8  
-**Instructor:** Donghui Jeong, 518 Davey, [djeong@psu.edu](mailto:djeong@psu.edu) · Office hours Tue 3:00 – 4:00 pm  
+**Term:** Fall 2026 | **Meetings:** Tue/Thu 10:35 – 11:50 am, 541 Davey | **Enrollment:** 12  
+**Instructor:** Donghui Jeong, 518 Davey, [djeong@psu.edu](mailto:djeong@psu.edu) · Office hours Tue 3:00 – 4:00 pm, or [by appointment](https://tinyurl.com/meetingdjeong)  
 **TA:** Tristan Weaver, [tsw5383@psu.edu](mailto:tsw5383@psu.edu) · Office hours Thu 3:00 – 4:00 pm and Fri 10:00 – 11:00 am, 441 Davey
 
 ---
@@ -96,7 +96,7 @@ The two lines without AI are attached to each map, not to the week.
 
 **Two lines are written without AI**, one at each end of the submission.
 
-*Opening:* the point in your solutions you were least able to verify. Eight such lines take a minute to read and show the instructor where the class is collectively unsteady before anyone reaches the board, which is where the stress test is aimed.
+*Opening:* the point in your solutions you were least able to verify. Twelve such lines take two minutes to read and show the instructor where the class is collectively unsteady before anyone reaches the board, which is where the stress test is aimed.
 
 *Closing:* where AI was wrong, incomplete, or confidently vague this week, and how you found out. If it was not, say so; that claim is testable at the board. If you worked some problems without AI, note which.
 
@@ -124,25 +124,27 @@ The four problems of a session are not independent. They are one argument cut in
 
 Nothing about where the difficulties lie. Naming a trap in the first five minutes retires the segment built around it.
 
-**Synthesis.** Three things, briefly: which of today's statements are physical and which are choices; where the class was collectively wrong, which the instructor can see from eight opening lines and one blackboard and nobody else can; and where this appears in research.
+**Synthesis.** Three things, briefly: which of today's statements are physical and which are choices; where the class was collectively wrong, which the instructor can see from twelve opening lines and one blackboard and nobody else can; and where this appears in research.
 
 Synthesis is about the reasoning that happened in the room, not about the physics. If the physics was wrong, that belongs in the repair. A synthesis block that becomes a corrective lecture defeats the format, and its brevity is what keeps it from becoming one.
 
-Class time is the only resource that cannot be reproduced at a desk: eight people and a blackboard in one room. Nothing that works equally well alone is scheduled into it.
+Class time is the only resource that cannot be reproduced at a desk: twelve people and a blackboard in one room. Nothing that works equally well alone is scheduled into it.
 
 ### Roles
 
-Each class has 4 presenters and 4 challengers. All eight students have a role in every class. Roles alternate between Tuesday and Thursday: Tuesday's presenters are Thursday's challengers, and conversely.
+Four names are drawn at the start of every class, one to each segment. Everyone else challenges. There is no assigned challenger, no alternate and no rota: if you see the weak step, say so.
 
-Which of the four problems you receive is drawn at the start of class. You therefore prepare all four regardless of role.
+The draw is random and it is made in the room. With twelve of you the chance of taking the board on any given day is one in three, and you do not know which of the four problems you would get. So you prepare all four, every time.
 
 **Presenter.** You reproduce the argument at the blackboard, state where each assumption enters, and mark what remains unresolved in your own understanding.
 
-**Challenger.** You raise the weakest step and press it. A question that merely asks for repetition does not discharge the role.
+**Everyone else.** Find the weakest step and press it. Continue the derivation if the presenter stalls and you can. A question that only asks for repetition is not a contribution.
+
+**The record.** Presenting and contributing are recorded class by class: a circle for taking the board, a check for a contribution that located something real. Participation is 30% of the grade (§10), and this is what it consists of. Nobody is asked to speak on a schedule. The accounting is simply not hidden from you.
 
 **Instructor.** The instructor takes an apparently harmless line and asks what it costs: Is this true, or true under an assumption you did not state? Is this a physical statement or a coordinate statement? Does it survive outside matter domination? Where exactly did general relativity enter?
 
-**Getting stuck is course material, not failure.** When a presenter stalls: 30 seconds alone, then the floor opens, then the instructor intervenes. The point at which the argument broke is recorded and becomes the starting point of that week's repair.
+**Getting stuck is course material, not failure.** When a presenter stalls: 30 seconds alone, then the floor, then the instructor. Picking up someone else's stalled derivation is the most valuable contribution available in this room and it is marked as one. The point at which the argument broke is recorded and becomes the starting point of that week's repair.
 
 ### After class
 
@@ -289,7 +291,7 @@ Two requirements follow.
 
 The instructor is away. Class meetings continue on the normal schedule, run by the students with the TA moderating. You arrive with the research question approved at the end of week 9 and you leave with a prototype.
 
-**Clinic sessions (4 meetings).** Two students per session put their question and prototype plan on the board; the other six challenge. Every student is on the board twice. The format is the one practised for nine weeks and it runs without the instructor.
+**Clinic sessions (4 meetings).** Three students per session, about twenty-five minutes each, put their question and prototype plan on the board while the other nine challenge. Every student is on the board once. The format is the one practised for nine weeks and it runs without the instructor.
 
 **Weekly progress report to the TA**, who uses AI to triage completeness, conceptual problems, unstated assumptions, questionable claims, and next steps, and returns written feedback.
 
@@ -313,7 +315,7 @@ Item 2 is load-bearing. Two weeks with a research topic and an AI reliably produ
 
 ## 9. Weeks 14–15: Capstone symposium
 
-Four sessions, eight talks. 20 minutes presentation, 15 minutes questions.
+Four sessions, twelve talks. 15 minutes presentation, 10 minutes questions.
 
 The talk is not judged on how much you produced. It is judged on whether it is a research talk:
 
@@ -343,7 +345,7 @@ A prototype that failed and is correctly diagnosed scores above a prototype that
 
 **Weekly work.** Correctness in the final version is a floor, and by then everyone should reach it: you have watched the material worked twice at a blackboard. The grade is carried by the repair record and by the two lines written without AI. A solution that was wrong and correctly diagnosed scores above one that was right and unexamined.
 
-**Participation.** Board segments are assessed on three axes: what you chose to put on the board, whether you reproduced the argument or transcribed it, and how you handled the questions. Errors made and worked through at the board are not penalised. Reciting a memorised solution is. The challenger role is assessed on whether the question you raised located a real weakness.
+**Participation.** Board segments are assessed on three axes: what you chose to put on the board, whether you reproduced the argument or transcribed it, and how you handled the questions. Errors made and worked through at the board are not penalised. Reciting a memorised solution is. Contributions from the floor are assessed on whether they located a real weakness, not on how often you spoke. Attendance credit (§11) enters here.
 
 **Problem sets.** The interaction reflection carries the majority of the weight.
 
@@ -353,11 +355,11 @@ A prototype that failed and is correctly diagnosed scores above a prototype that
 
 ## 11. Attendance
 
-This course is student presentation and challenge. Attendance is not encouraged; it is required. With an enrolment of 8 there is no slack: if you are not in the room, one of the four problems has no presenter and a classmate covers it. The cost of an absence is paid by the other seven before it is paid by you.
+This course is student presentation and challenge. Attendance is not encouraged; it is required. If you are not in the room you are not in the draw, you are not contributing, and neither shows up in the record. Both halves of the participation grade are earned here and nowhere else.
 
 **Attendance credit.** Every student begins the term with full attendance credit. If you are absent and the draw assigns you a problem, you lose one credit. Absence on a day you were not drawn carries no deduction, because the class absorbed it.
 
-**Covering a missing presenter.** The segment goes to a volunteer, who gains one attendance credit. If no one volunteers, it is redrawn among those present. Nobody in this room is ever unprepared for a problem: challengers prepare all four exactly as presenters do, so stepping in costs you an expectation, not a night of work.
+**Covering a missing presenter.** The segment goes to whoever takes it, and they get the circle. Nobody in this room is ever unprepared for a problem: everyone prepares all four, so stepping in costs you an expectation, not a night of work.
 
 **Arranged absence.** Notify the instructor before the Monday deadline and you are removed from the draw. No credit is lost, and you owe one additional presenter slot later in the term. Illness, research travel and comparable obligations are arranged absences: the distinction is notice, not justification.
 
