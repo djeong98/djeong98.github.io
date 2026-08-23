@@ -31,7 +31,9 @@ Each of these numbers is a statement about what the universe contains or how it 
 
 ### What I am here for
 
-My aim for the term is that you leave able to command AI as a scientist: to point it at the right problem, to check what comes back, and to know when it is confidently wrong. Not to be its operator, and not to be its audience.
+My greatest aim for the term is that you leave a productive scientific commander of the AI army.
+
+The figure is exact, which is why I use it. An army is fast, tireless and obedient, and it has no opinion whatever about whether the objective is worth taking. Choosing the objective, reading the ground, and recognising a confident report from the field as wrong are the commander's work, and none of it gets easier as the army grows. It becomes the only part that matters.
 
 ### On being wrong in this room
 
