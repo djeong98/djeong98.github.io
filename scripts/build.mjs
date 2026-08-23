@@ -44,6 +44,15 @@ function clean(html) {
     );
 }
 
+function cleanClasses(html) {
+  return clean(html)
+    .replace(
+      /(<div class="font_table">Fall 2026<\/div>\s*<\/td>\s*<td>\s*<div class="font_table"><a href=")https:\/\/sites\.psu\.edu\/cosmology\//,
+      "$1https://djeong98.github.io/cosmology/",
+    )
+    .replaceAll("ASTRO545: Cosmology", "ASTRO/PHYS 545: Cosmology");
+}
+
 const manualPublications = [
   `[118] Tristan S. Weaver, David Radice, <strong>Donghui Jeong</strong>, and Victor Liu<br />
 <em>Gravitational Wave Modeling of White-Dwarf–Compact-Object Binaries and Observational Outlook</em><br />
@@ -374,7 +383,7 @@ const home = layout({
           <p>Galaxy clustering, cosmic rulers, and local tides.</p>
           <span class="class-link">Read the student notes ${icon("external")}</span>
         </a>
-        <a class="class-card" href="https://sites.psu.edu/cosmology/" target="_blank" rel="noopener">
+        <a class="class-card" href="https://djeong98.github.io/cosmology/" target="_blank" rel="noopener">
           <span class="class-term">Fall 2026 · ASTRO 545</span>
           <h3>Cosmology</h3>
           <p>Physical foundations and the evolution of the Universe.</p>
@@ -607,7 +616,7 @@ const teaching = layout({
         <span class="course-feature-link">Read the notes ${icon("external")}</span>
       </a>
       <div class="course-list reveal">
-        ${clean(bySlug.classes)
+        ${cleanClasses(bySlug.classes)
           .replace(/<div class="top_box">[\s\S]*?<\/div>/, "")
           .replace('<div class="top_shade_box">', "")
           .replace(/<\/div>\s*$/, "")}
