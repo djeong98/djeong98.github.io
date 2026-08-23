@@ -2,7 +2,7 @@
 
 ### What is covered, and what you should be able to do with it
 
-The list below is the plan for the term. Topics and their order may change during the term.
+The list below is the plan for the term. Topics and their order may change.
 
 | Weeks | Phase | Primary deliverable |
 |---|---|---|

@@ -21,7 +21,7 @@ The loop runs three times over, on material that is progressively less well defi
 
 Class time is not spent on lectures. You read, you solve eight problems a week, and in each meeting four of you work four of them at the blackboard while the rest of the room enhances what goes up there. Use AI freely while you prepare; the blackboard establishes whether the work is yours.
 
-The three office hours cover the week. Tuesday and Thursday afternoons sit a few hours after each class, while whatever broke at the board is still fresh, and Friday morning is before the final version is due. Tristan also takes drop-ins, with or without an appointment.
+Three office hours cover the week. My Tuesday hour and Tristan's Thursday hour sit a few hours after each class, while whatever broke at the board is still fresh, and his Friday morning falls before the final version is due. Tristan takes drop-ins during both of his.
 
 <div class="cards">
 <div class="card"><a href="intro.html">First class</a><p>The slides from week 1: the premise, and what a class looks like from the inside.</p></div>

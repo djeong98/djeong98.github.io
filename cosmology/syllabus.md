@@ -19,13 +19,13 @@ The loop runs three times over, on material that is progressively less well defi
 
 Use AI freely; it is encouraged and unrestricted (§12). Whatever route you take, you are expected to defend at a blackboard anything that appears in work you submit under your name.
 
-**What you check AI against changes through the term, by design.** In the foundation weeks you have the course lecture notes: a document that is supposed to be correct, against which an AI derivation can be compared line by line. I wrote them and nobody has refereed them, so "supposed to be" is doing real work in that sentence. Finding an error in the notes is worth more to me than any solved problem, and I would far rather hear about it at the blackboard than not at all. In the map weeks you have papers instead, which are authoritative in a weaker sense and disagree with one another. In the final project you have your own map and nothing else. The written reference is withdrawn in stages, but the instructor is not: the standard in the room is the same in week 15 as in week 1, and the capstone is where you find out whether it has become yours.
+**What you check AI against changes through the term, by design.** In the foundation weeks you have the course lecture notes: a document that is supposed to be correct, against which an AI derivation can be compared line by line. I wrote them and nobody has refereed them, so "supposed to be" is doing real work in that sentence. Finding an error in the notes is worth more to me than any solved problem, and I would far rather hear about it at the blackboard than not at all. In the map weeks you have papers instead, which are authoritative in a weaker sense and disagree with one another. In the final project you have your own map and nothing else. The written reference is withdrawn in stages, but the instructor is not: the standard in the room is the same in week 15 as in week 1, and the capstone is where you find out whether that standard has become yours.
 
-The work in the foundation weeks is therefore not to reproduce the notes. It is to read them, and then to solve eight problems that the notes make possible without making easy.
+The notes exist, so reproducing them is not the work. Reading them is, and then solving eight problems that the notes make possible without making easy.
 
 **One thing to settle at the outset.** Cosmology has a short list of very well measured numbers and it is easy to mistake them for the subject. Consider what the precision is hiding.
 
-We know the dark matter density to a per cent and we do not know what dark matter is. We know the dark energy density better than that and have no account of it whatsoever. We knew the baryon density to a per cent for twenty years while being unable to say where most of the baryons were, and that accounting closed only recently. And "the CMB is a blackbody" is a statement about a bound, measured in 1990, not improved since, and sitting three orders of magnitude above the distortion that $\Lambda$CDM predicts and nobody has been funded to look for.
+We know the dark matter density to a per cent and we do not know what dark matter is. We know the dark energy density better than that and have no account of it whatsoever. We knew the baryon density to a per cent for twenty years while being unable to say where most of the baryons were, and that accounting closed only recently. And "the CMB is a blackbody" is a statement about a bound, measured in 1990, not improved since, and sitting three orders of magnitude above the distortion $\Lambda$CDM predicts. No mission since has gone looking.
 
 Each of these numbers is a statement about what the universe contains or how it began. Measuring them this accurately has done nothing to say what dark matter or dark energy is, and those two questions remain among the hardest in modern physics. Precision and ignorance sit together here. A parameter carried without its physical content is not knowledge of anything, and it is the part of the work an AI already does better than you.
 
@@ -37,7 +37,7 @@ The figure is exact, which is why I use it. An army is fast, tireless and obedie
 
 ### On being wrong in this room
 
-The format puts you at a blackboard in front of eleven other people, on a problem you may not have finished thinking about. Your own solution is in your hand if you want it; what is being watched is whether you are reconstructing the argument or copying it. You will be stuck there, publicly, more than once. That is not a side effect of the design; it is the design.
+The format puts you at a blackboard in front of eleven other people, on a problem you may not have finished thinking about. Bring your own solution up with you; nothing is gained by making you work from memory. What is being watched is whether you are reconstructing the argument or copying it. You will be stuck there, publicly, more than once. That is not a side effect of the design; it is the design.
 
 What you can do at a blackboard is a trained capacity and not a fixed one. It improves with the specific practice of doing it badly first, and the discomfort of not yet being able to do something is largely what improving feels like from the inside. If you arrive with a settled picture of what you are and are not good at, this term will be unpleasant and you will learn less than the person beside you who arrived willing to be visibly wrong. Leave the fixed picture at the door. It was never accurate anyway.
 
@@ -58,7 +58,7 @@ By the end of the term you can:
 3. **Literature to knowledge map.** Read a body of papers and extract the intellectual structure of a subject: what is claimed, what was measured, what is assumed, and what would overturn it.
 4. **Research initiation.** Identify a genuine gap, convert it into a research question, and execute the smallest piece of evidence that moves it forward.
 
-The goal is not a finished researcher in fifteen weeks. It is a student who can begin an independent scientific investigation.
+Fifteen weeks produce a student who can begin an independent scientific investigation, not a finished researcher.
 
 A specific list of what you should be able to do, organised by topic, is on the [Topics and Objectives](topics.html) page.
 
@@ -118,7 +118,7 @@ Monday's deadline is for the written solution. Being able to stand at a blackboa
 
 *Closing:* where AI was wrong, incomplete, or confidently vague this week, and how you found out. If it was not, say so; that claim is testable at the board. If you worked some problems without AI, note which.
 
-These two lines are the only written record the course keeps of how you work.
+With the problem-set reflection (§6), these two lines are the whole written record of how you work.
 
 **Preparing for the board.** Everything you present is written on the blackboard by hand, in eight minutes. Deciding what earns a place there is the central act of understanding in this course, and it is the one step AI cannot do for you: a solution you did not compress yourself does not fit on a board. Nothing about this preparation is collected. The board is the assessment.
 
@@ -144,7 +144,7 @@ Nothing about where the difficulties lie. Naming a trap in the first five minute
 
 **Synthesis.** Three things, briefly: which of today's statements are physical and which are choices; where the class was collectively wrong, which the instructor can see from twelve opening lines and one blackboard and nobody else can; and where this appears in research.
 
-Synthesis is about the reasoning that happened in the room, not about the physics. If the physics was wrong, that belongs in the repair. A synthesis block that becomes a corrective lecture defeats the format, and its brevity is what keeps it from becoming one.
+Synthesis is about the reasoning that happened in the room, not about the physics. If the physics was wrong, that belongs in the repair. A synthesis block that turns into a corrective lecture defeats the format. Ten minutes is the guard.
 
 Class time is the only resource that cannot be reproduced at a desk: twelve people and a blackboard in one room. Nothing that works equally well alone is scheduled into it.
 
@@ -176,7 +176,7 @@ Nobody at this blackboard is defending anything. The room is working out togethe
 
 **Final version due Friday.** Across the week your solutions pass through three states: what you submitted Monday, what Tuesday exposed, and what Thursday exposed. You repair them after each class and submit once at the end.
 
-The final version carries its own history: changes marked or shown as a diff, with two or three sentences on what was wrong and why you had not caught it. That history is the graded part. A solution that was wrong and correctly repaired stands above one that was cautiously vague and needed no repair.
+The final version carries its own history: changes marked or shown as a diff, with two or three sentences on what was wrong and why you had not caught it. That history is the graded part.
 
 Two or three times in the term the repair is done in class instead, with the instructor watching. What you ask AI immediately after being told an assumption of yours is wrong is the subject of this course, and it is not visible in a submitted file.
 
@@ -218,7 +218,7 @@ Two sets of topics are deliberately absent.
 
 The classical cosmological tests (redshift drift, number counts, Olbers' paradox, Alcock-Paczynski, optical depth) are applications of the week 4 machinery rather than foundations of it, and are set as a problem set instead of taking class time.
 
-Everything downstream of equilibrium thermodynamics (freeze-out, dark matter relic abundance, nucleosynthesis, recombination, linear perturbation theory) enters in the map phase as literature rather than as derivation. This is the largest single choice in the syllabus, and it is a choice rather than a compression. The standard curriculum marches through cosmic history deriving everything and arrives at the CMB power spectrum having spent a term on derivations most of you will never perform again.
+Everything downstream of equilibrium thermodynamics (freeze-out, dark matter relic abundance, nucleosynthesis, recombination, linear perturbation theory) enters in the map phase as literature rather than as derivation. This is the largest single choice in the syllabus, and it is not a cut for time. The standard curriculum marches through cosmic history deriving everything and arrives at the CMB power spectrum having spent a term on derivations most of you will never perform again.
 
 Note what this is not. Linear perturbation theory is not omitted. It appears in the evidence for dark matter, in how the initial conditions are measured, in every survey session, and in most of the papers you read, and you need to understand it well enough to tell whether a claim resting on it is sound. What you will not do here is work the derivation by hand.
 
@@ -250,9 +250,9 @@ Step 4 is where this is assessed. Step 3 is not. Step 1 exists so that Step 4 ha
 
 Ten sessions, ten subjects, one per session and two a week. The instructor supplies a bounded paper set, two or three papers, for each. The map replaces the problem set as that session's deliverable.
 
-Two subjects a week is a heavier reading load than the foundation weeks carry, and a lighter writing one. The paper budget is what keeps it feasible, and it is stated rather than suggested.
+Two subjects a week reads heavier than the foundation weeks and writes lighter.
 
-The goal is not three paper summaries. The goal is the structure of the subject: **paper-centric → idea-centric.**
+Three paper summaries are not a map. What you want is the structure of the subject: **paper-centric → idea-centric.**
 
 ### The subjects
 
@@ -297,9 +297,7 @@ For a subject that is largely settled, segment 4 asks where the settling stops a
 
 ### Attribution
 
-The failure mode of this phase is not error but fabrication. AI produces fluent literature summaries containing citations that do not exist, claims attributed to papers that concluded otherwise, and positions abandoned a decade ago presented as current. In the foundation weeks the notes catch this. Here nothing does.
-
-Two requirements follow.
+The failure mode of this phase is not error but fabrication. AI produces fluent literature summaries containing citations that do not exist, claims attributed to papers that concluded otherwise, and positions abandoned a decade ago presented as current. In the foundation weeks the notes catch this. Here only the room does, so two requirements follow.
 
 **Every claim attributed to a paper must be locatable in it.** The standing question at the board is "where in the paper," and the answer is a section or figure number.
 
@@ -309,7 +307,7 @@ Two requirements follow.
 
 **Synthesis.** Which assumption on today's board appeared more than once. Usually one assumption holds up half the subject, and it is visible only after all four segments are up.
 
-**Literature budget.** Each map has a stated paper budget, and you are not required to follow reference chains beyond it. You are training here to know when to stop reading and start thinking, as much as anything else.
+**Literature budget.** Each map has a paper budget, stated rather than suggested, and you are not required to follow reference chains beyond it. You are training here to know when to stop reading and start thinking, as much as anything else.
 
 ---
 
@@ -358,7 +356,7 @@ The talk is not judged on how much you produced. It is judged on whether it is a
 
 The last item is why the survey sessions of weeks 12–13 come where they do. "What I would do next" answered with reference to data that will exist within a few years is a plan; answered otherwise it is a wish.
 
-A prototype that failed and is correctly diagnosed scores above a prototype that succeeded and is not understood.
+A failed prototype, correctly diagnosed, is a result. A successful one you cannot explain is not.
 
 ---
 
@@ -371,7 +369,7 @@ A prototype that failed and is correctly diagnosed scores above a prototype that
 | Problem sets (3) | 15% |
 | Final project: question, prototype, capstone talk | 30% |
 
-**Weekly work.** Correctness in the final version is a floor, and by then everyone reaches it: you have watched the material worked twice at a blackboard. The grade is carried by the repair record and by the two lines written without AI. A solution that was wrong and correctly diagnosed scores above one that was right and unexamined.
+**Weekly work.** Correctness in the final version is a floor and not the grade: by then you have watched the material worked twice at a blackboard. What is graded is the repair record and the two lines written without AI. A solution that was wrong and correctly diagnosed scores above one that was right and unexamined.
 
 **Participation.** Board segments are assessed on three axes: what you chose to put on the board, whether you reproduced the argument or transcribed it, and how you handled the questions. Errors made and worked through at the board are not penalised. Reciting a memorised solution is. Enhancements from the floor are assessed on whether they did one of the three things in §4, not on how often you spoke. Attendance credit (§11) enters here.
 
@@ -379,7 +377,9 @@ A prototype that failed and is correctly diagnosed scores above a prototype that
 
 **Final project.** Weighted across the week 11 brief, the prototype, and the capstone talk.
 
-**Who grades.** The TA does. Written work is marked by the TA against the criteria above, and the instructor's record of the blackboard is handed over rather than applied. The instructor's role in the room is to press the argument, not to score the person giving it (§1).
+**Who grades.** The TA does. Written work is marked against the criteria above, and the instructor's record of the board is handed over rather than applied. The instructor's role in the room is to press the argument, not to score the person giving it (§1).
+
+**Official solutions.** The TA posts them after the Friday deadline, never before. Releasing them earlier would turn Monday's submission into a draft and the week's repair into copying.
 
 ---
 
@@ -417,14 +417,14 @@ Every submission carries your name and your responsibility.
 
 | When | What | AI |
 |---|---|---|
-| Monday, noon | Foundation weeks: solutions to the week's eight problems | Required |
-| Monday and Wednesday, noon | Map weeks: the map for the next session | Required |
-| Friday | Final versions, with their repair histories | Required |
+| Monday, noon | Foundation weeks: solutions to the week's eight problems | Unrestricted, except the two lines |
+| Monday and Wednesday, noon | Map weeks: the map for the next session | Unrestricted, except the two lines |
+| Friday | Final versions, with their repair histories | Unrestricted |
 | Weeks 2, 4, 6 | Problem set: baseline, solution, reflection | Mixed (§6) |
-| End of week 9 | Research question, approved before the instructor's departure | Required |
-| Weeks 10–11, weekly | Progress report to the TA | Required |
-| End of week 11 | Question, minimal evidence, prototype with its checks | Required |
-| Weeks 14–15 | Capstone talk | Required |
+| End of week 9 | Research question, approved before the instructor's departure | Unrestricted |
+| Weeks 10–11, weekly | Progress report to the TA | Unrestricted |
+| End of week 11 | Question, minimal evidence, prototype with its checks | Unrestricted |
+| Weeks 14–15 | Capstone talk | Unrestricted |
 
 ---
 

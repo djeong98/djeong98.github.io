@@ -3,7 +3,7 @@
 ## What the assignments are for, in order of importance
 
 - They are how you learn the material. Class time is not a lecture, and the problems are where the reading turns into something you can use.
-- They are what you defend at the blackboard. One of the eight is drawn for you at the start of each meeting, and you do not know which.
+- They are what you defend at the board. Four names are drawn at the start of each meeting, one to each of that day's four problems, so you do not know whether you will be drawn or which problem you would get.
 - They reach into material the notes do not cover.
 - They earn you credit toward the final grade.
 
@@ -32,7 +32,7 @@ Every submission opens with one line and closes with another, both **written wit
 
 **Opening.** The point in your solutions you were least able to verify.
 
-**Closing.** Where AI was wrong, incomplete, or confidently vague this week, and how you found out. If it was not, say so; that claim is testable at the blackboard. If you worked some problems without AI, note which.
+**Closing.** Where AI was wrong, incomplete, or confidently vague this week, and how you found out. If it was not, say so; that claim is testable at the board. If you worked some problems without AI, note which.
 
 These two lines are where your judgment rather than your output is visible, and they are the only written record the course keeps of how you work.
 
@@ -40,11 +40,11 @@ These two lines are where your judgment rather than your output is visible, and 
 
 The final version carries its own history: changes marked or shown as a diff, with two or three sentences on what was wrong and why you had not caught it.
 
-That history is the graded part. Correctness in the final version is a floor, and by then everyone should reach it: you have watched the material worked twice at a blackboard. A solution that was wrong and correctly diagnosed scores above one that was right and unexamined.
+That history is the graded part. Correctness in the final version is a floor and not the grade: by then you have watched the material worked twice at a blackboard. A solution that was wrong and correctly diagnosed scores above one that was right and unexamined.
 
 ## Problem sets
 
-Three, in weeks 2, 4 and 6, with the due date announced when each is assigned. These are separate from the weekly eight and exist because of a limit in the class format: a board segment is eight minutes, so the weekly problems never ask you to sustain a calculation across an afternoon. A problem set does. The criterion is simply that it does not fit on a blackboard.
+Three, in weeks 2, 4 and 6, with the due date announced when each is assigned. These are separate from the weekly eight and exist because of a limit in the class format: a board segment is eight minutes, so the weekly set never asks you to sustain a calculation across an afternoon. A problem set does. The criterion is simply that it does not fit on a blackboard.
 
 One problem, not a set of exercises. The workflow is fixed.
 
@@ -73,5 +73,5 @@ Code, where a problem calls for it, is submitted alongside as a notebook or a sc
 
 - **Start early.** Some problems need thought or a conversation, by design. Office hours exist for that, and they are useless the day before a deadline.
 - **Read the notes before attempting the problems.** Going in cold is inefficient and defeats the purpose.
-- **Ask yourself whether each answer makes sense.** This catches subtle errors and forces you to read your own solution critically, and reading your own work critically is the whole subject of this course.
-- **Study the official solutions even when you were right.** They may show you a route you did not consider.
+- **Ask yourself whether each answer makes sense.** Asking that catches subtle errors and forces you to read your own solution critically, which is the subject of this course.
+- **Study the official solutions even when you were right.** The TA posts them after the Friday deadline, and they may show you a route you did not consider.
