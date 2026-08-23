@@ -9,7 +9,7 @@
 
 ## 1. What this course is
 
-This is not a lecture course with AI added to it. The premise is that AI systems now produce cosmology derivations, code, and literature summaries of high apparent quality, and that the scarce skill is no longer generating such material but judging whether it is correct.
+This is not a lecture course with AI added to it. The premise is that AI systems now produce cosmology derivations, code, and literature summaries of high apparent quality, so producing such material is no longer the scarce thing. What is scarce is the ability to carry it the whole way: to choose what is worth asking, to tell whether what comes back is true, and to get from there to something nobody knew before.
 
 The course trains one loop, repeatedly:
 
