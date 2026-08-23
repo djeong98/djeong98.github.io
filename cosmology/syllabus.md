@@ -150,7 +150,7 @@ Class time is the only resource that cannot be reproduced at a desk: all of us a
 
 ### Roles
 
-Four names are drawn at the start of every class, one to each segment. Everyone else enhances what goes on the board. There is no assigned challenger, no alternate and no rota: if you see something, say it.
+Four names are drawn at the start of every class, one to each segment. Everyone else enhances what goes on the board: all of you are challenger and alternate at once, on duty every class. If you see something, say it.
 
 The draw is random and it is made in the room. Each draw is independent: taking the board on Tuesday does not remove you from Thursday's draw, and it is possible to be drawn twice in a week or not at all for three. Four names out of a class this size is not long odds, and you do not know which of the four problems you get. So you prepare all four, every time.
 
