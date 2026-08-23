@@ -1,6 +1,6 @@
 # ASTRO/PHYS 545: Cosmology
 
-### Physical foundations, and how to tell whether a claim is right
+### Physical foundations, and how to work with AI
 
 <div class="factbox">
 <p><strong>Instructor</strong> Prof. Donghui Jeong · 518 Davey · <a href="mailto:djeong@psu.edu">djeong@psu.edu</a></p>
