@@ -138,9 +138,15 @@ The draw is random and it is made in the room. Each draw is independent: taking 
 
 **Presenter.** You reproduce the argument at the blackboard, state where each assumption enters, and mark what remains unresolved in your own understanding.
 
-**Everyone else.** Find the weakest step and press it. Continue the derivation if the presenter stalls and you can. A question that only asks for repetition is not a contribution.
+**Everyone else.** Three things earn a mark.
 
-**The record.** Presenting and contributing are recorded class by class: a circle for taking the board, a check for a contribution that located something real. Participation is 30% of the grade (§10), and this is what it consists of. Nobody is asked to speak on a schedule. The accounting is simply not hidden from you.
+- **Locating a weakness.** An assumption that was used and not stated, a step that does not follow, a result quoted where it does not apply.
+- **Picking up a stalled derivation.** Continuing where the presenter stopped.
+- **Adding what the presenter did not have.** A different route to the same place, a connection to something from another week, a physical reading of a step that had been only algebra.
+
+The third is worth as much as the first. With twelve of you there are usually two or three ways through a problem, and a segment that surfaces them is worth more than one that does not. A question that asks for repetition is none of the three.
+
+**The record.** Presenting and contributing are recorded class by class: a circle for taking the board, a check for any of the three above. Participation is 30% of the grade (§10), and this is what it consists of. Nobody is asked to speak on a schedule. The accounting is simply not hidden from you.
 
 **Instructor.** The instructor takes an apparently harmless line and asks what it costs: Is this true, or true under an assumption you did not state? Is this a physical statement or a coordinate statement? Does it survive outside matter domination? Where exactly did general relativity enter?
 
@@ -345,7 +351,7 @@ A prototype that failed and is correctly diagnosed scores above a prototype that
 
 **Weekly work.** Correctness in the final version is a floor, and by then everyone should reach it: you have watched the material worked twice at a blackboard. The grade is carried by the repair record and by the two lines written without AI. A solution that was wrong and correctly diagnosed scores above one that was right and unexamined.
 
-**Participation.** Board segments are assessed on three axes: what you chose to put on the board, whether you reproduced the argument or transcribed it, and how you handled the questions. Errors made and worked through at the board are not penalised. Reciting a memorised solution is. Contributions from the floor are assessed on whether they located a real weakness, not on how often you spoke. Attendance credit (§11) enters here.
+**Participation.** Board segments are assessed on three axes: what you chose to put on the board, whether you reproduced the argument or transcribed it, and how you handled the questions. Errors made and worked through at the board are not penalised. Reciting a memorised solution is. Contributions from the floor are assessed on whether they did one of the three things in §4, not on how often you spoke. Attendance credit (§11) enters here.
 
 **Problem sets.** The interaction reflection carries the majority of the weight.
 
