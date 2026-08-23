@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102c3b">
+<meta name="robots" content="noindex">
+<title>Draw · ASTRO/PHYS 545</title>
+<link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+<style>
+:root{
+  --ink:#102c3b;--ink-deep:#0a202c;--ocean:#174d62;--teal:#1f6f78;
+  --aqua:#7fc8bd;--coral:#f28a6e;--cream:#f4f1e9;--paper:#fbfaf6;
+  --line:rgba(16,44,59,.16);--muted:#62727a;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:"Avenir Next",Avenir,"Helvetica Neue",Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);
+  -webkit-font-smoothing:antialiased;line-height:1.6}
+.site-header{background:var(--ink);color:var(--cream)}
+.header-inner{max-width:1000px;margin:0 auto;padding:.95rem 1.5rem;
+  display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:.6rem;color:#fff;text-decoration:none}
+.brand-mark{width:22px;height:22px;position:relative;flex:none}
+.brand-orbit{position:absolute;inset:0;border:1px solid var(--aqua);border-radius:50%;
+  opacity:.75;transform:rotate(-18deg) scaleY(.55)}
+.brand-core{position:absolute;left:50%;top:50%;width:7px;height:7px;margin:-3.5px 0 0 -3.5px;
+  background:var(--aqua);border-radius:50%}
+.brand strong{display:block;font-size:.98rem;font-weight:600}
+.brand small{display:block;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--aqua);margin-top:.12rem}
+.site-header a.back{margin-left:auto;color:rgba(244,241,233,.72);text-decoration:none;
+  font-size:.84rem}
+.site-header a.back:hover{color:#fff}
+
+main{max-width:1000px;margin:0 auto;padding:2.2rem 1.5rem 4rem}
+h1{font-size:1.7rem;font-weight:600;letter-spacing:-.015em;margin-bottom:.3rem}
+.sub{color:var(--muted);font-family:var(--serif);font-style:italic;margin-bottom:2rem}
+
+.stage{background:var(--ink);color:#fff;border-radius:12px;padding:2rem 1.8rem;
+  min-height:280px;display:flex;flex-direction:column;justify-content:center;
+  box-shadow:0 20px 50px rgba(5,29,39,.18)}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+@media(max-width:760px){.slots{grid-template-columns:repeat(2,1fr)}}
+.slot{background:rgba(255,255,255,.06);border:1px solid rgba(127,200,189,.2);
+  border-radius:10px;padding:1.1rem 1rem;text-align:center;min-height:130px;
+  display:flex;flex-direction:column;justify-content:center;gap:.5rem}
+.slot .q{font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--aqua)}
+.slot .who{font-size:clamp(1.1rem,2.4vw,1.7rem);font-weight:600;line-height:1.2;
+  word-break:break-word}
+.slot.empty .who{color:rgba(244,241,233,.35);font-weight:400;font-size:1.05rem}
+.stage-note{margin-top:1.4rem;font-size:.82rem;color:rgba(244,241,233,.6);text-align:center}
+
+.controls{display:flex;gap:.7rem;flex-wrap:wrap;margin:1.4rem 0 2rem;align-items:center}
+button{font-family:var(--sans);font-size:.92rem;font-weight:600;border-radius:8px;
+  padding:.65rem 1.3rem;border:1px solid var(--line);background:#fff;color:var(--ink);
+  cursor:pointer}
+button:hover{border-color:var(--teal);color:var(--teal)}
+button.primary{background:var(--teal);border-color:var(--teal);color:#fff;
+  font-size:1rem;padding:.75rem 1.9rem}
+button.primary:hover{background:var(--ocean);border-color:var(--ocean);color:#fff}
+button:disabled{opacity:.4;cursor:not-allowed}
+.hint{font-size:.8rem;color:var(--muted)}
+
+.panels{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem}
+@media(max-width:860px){.panels{grid-template-columns:1fr}}
+.panel{border:1px solid var(--line);border-radius:10px;background:#fff;padding:1.2rem 1.3rem}
+.panel h2{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);
+  font-weight:600;margin-bottom:.9rem}
+textarea{width:100%;min-height:180px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+  font-size:.85rem;line-height:1.6;padding:.7rem;border:1px solid var(--line);
+  border-radius:7px;background:var(--paper);color:var(--ink);resize:vertical}
+.roster{list-style:none;max-height:320px;overflow-y:auto}
+.roster li{display:flex;align-items:center;gap:.6rem;padding:.32rem 0;
+  border-bottom:1px solid var(--line);font-size:.9rem}
+.roster li:last-child{border-bottom:0}
+.roster input{width:15px;height:15px;accent-color:var(--teal);flex:none}
+.roster .nm{flex:1}
+.roster .ct{font-size:.75rem;color:var(--muted);font-variant-numeric:tabular-nums;
+  background:var(--cream);border-radius:20px;padding:.1rem .55rem}
+.roster li.out .nm{color:var(--muted);text-decoration:line-through}
+.roster li.hot .ct{background:var(--aqua);color:var(--ink-deep);font-weight:600}
+.roster li.cold .ct{background:#f8ded5;color:#8a3c22;font-weight:600}
+
+.record{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.8rem;
+  background:var(--cream);border-radius:7px;padding:.75rem .85rem;
+  white-space:pre-wrap;word-break:break-word;min-height:64px;color:var(--ink-deep)}
+.privacy{margin-top:2rem;padding:1rem 1.2rem;border-left:3px solid var(--coral);
+  background:#fff;border-radius:0 8px 8px 0;font-size:.85rem;color:var(--muted)}
+.privacy strong{color:var(--ink)}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true"><span class="brand-orbit"></span><span class="brand-core"></span></span>
+      <span><strong>ASTRO/PHYS 545</strong><small>Cosmology · Penn State</small></span>
+    </a>
+    <a class="back" href="index.html">← Course site</a>
+  </div>
+</header>
+
+<main>
+  <h1>The draw</h1>
+  <p class="sub">Four names, one to each problem. Independent every class.</p>
+
+  <div class="stage">
+    <div class="slots" id="slots"></div>
+    <p class="stage-note" id="stageNote">Paste the roster below, then draw.</p>
+  </div>
+
+  <div class="controls">
+    <button class="primary" id="drawBtn">Draw</button>
+    <button id="clearBtn">Clear</button>
+    <span class="hint" id="hint"></span>
+  </div>
+
+  <div class="panels">
+    <div class="panel">
+      <h2>Roster</h2>
+      <ul class="roster" id="roster"></ul>
+      <p class="hint" style="margin-top:.8rem">Untick anyone who is out today; they come out of this draw only.</p>
+      <details style="margin-top:1rem">
+        <summary class="hint" style="cursor:pointer">Edit the roster</summary>
+        <textarea id="names" placeholder="One name per line"></textarea>
+        <button id="saveBtn" style="margin-top:.6rem">Save roster</button>
+      </details>
+    </div>
+
+    <div class="panel">
+      <h2>For the spreadsheet</h2>
+      <div class="record" id="record">Nothing drawn yet.</div>
+      <button id="copyBtn" style="margin-top:.8rem">Copy</button>
+      <h2 style="margin-top:1.6rem">Times drawn</h2>
+      <p class="hint">Counts are shown beside each name. Pure random draws are uneven; this is only so you can see it, not so you can correct it.</p>
+      <button id="resetCountsBtn" style="margin-top:.8rem">Reset counts</button>
+    </div>
+  </div>
+
+  <div class="privacy">
+    <strong>Names never leave this browser.</strong> The roster and the counts are kept in this
+    browser's local storage. Nothing is sent anywhere and nothing is stored in the site's
+    repository, so the page can sit on a public site without publishing a class list. Open it on a
+    different machine and it is empty.
+  </div>
+</main>
+
+<script>
+(function(){
+  var KEY='a545.roster', CKEY='a545.counts';
+  var names=[], counts={}, out={};
+
+  function load(){
+    try{
+      names=JSON.parse(localStorage.getItem(KEY)||'[]');
+      counts=JSON.parse(localStorage.getItem(CKEY)||'{}');
+    }catch(e){ names=[]; counts={}; }
+  }
+  function save(){
+    try{
+      localStorage.setItem(KEY,JSON.stringify(names));
+      localStorage.setItem(CKEY,JSON.stringify(counts));
+    }catch(e){}
+  }
+
+  var slotsEl=document.getElementById('slots'),
+      rosterEl=document.getElementById('roster'),
+      namesEl=document.getElementById('names'),
+      recEl=document.getElementById('record'),
+      hintEl=document.getElementById('hint'),
+      noteEl=document.getElementById('stageNote'),
+      drawBtn=document.getElementById('drawBtn');
+
+  function renderSlots(picks){
+    slotsEl.innerHTML='';
+    for(var i=0;i<4;i++){
+      var p=picks&&picks[i];
+      var d=document.createElement('div');
+      d.className='slot'+(p?'':' empty');
+      d.innerHTML='<div class="q">Problem '+(i+1)+'</div><div class="who">'+
+                  (p?escape_(p):'—')+'</div>';
+      slotsEl.appendChild(d);
+    }
+  }
+  function escape_(s){ var d=document.createElement('div'); d.textContent=s; return d.innerHTML; }
+
+  function renderRoster(){
+    rosterEl.innerHTML='';
+    var vals=names.map(function(n){return counts[n]||0;});
+    var mx=Math.max.apply(null,vals.concat([0])), mn=Math.min.apply(null,vals.concat([0]));
+    names.forEach(function(n){
+      var li=document.createElement('li');
+      var c=counts[n]||0;
+      if(out[n]) li.className='out';
+      else if(mx>0&&c===mx&&mx!==mn) li.className='hot';
+      else if(mx>0&&c===mn&&mx!==mn) li.className='cold';
+      var cb=document.createElement('input');
+      cb.type='checkbox'; cb.checked=!out[n];
+      cb.addEventListener('change',function(){ out[n]=!cb.checked; renderRoster(); updateHint(); });
+      var nm=document.createElement('span'); nm.className='nm'; nm.textContent=n;
+      var ct=document.createElement('span'); ct.className='ct'; ct.textContent=c;
+      li.appendChild(cb); li.appendChild(nm); li.appendChild(ct);
+      rosterEl.appendChild(li);
+    });
+    namesEl.value=names.join('\n');
+  }
+
+  function pool(){ return names.filter(function(n){return !out[n];}); }
+
+  function updateHint(){
+    var p=pool().length;
+    hintEl.textContent = names.length ? (p+' in the draw'+(p<names.length?', '+(names.length-p)+' out today':'')) : '';
+    drawBtn.disabled = p<1;
+    if(names.length&&p<4) noteEl.textContent='Fewer than four available; the draw takes what there is.';
+  }
+
+  // Fisher-Yates on a copy, using crypto when available
+  function shuffle(a){
+    a=a.slice();
+    for(var i=a.length-1;i>0;i--){
+      var j;
+      if(window.crypto&&window.crypto.getRandomValues){
+        var r=new Uint32Array(1);
+        do{ window.crypto.getRandomValues(r); }while(r[0]>=4294967296-(4294967296%(i+1)));
+        j=r[0]%(i+1);
+      } else { j=Math.floor(Math.random()*(i+1)); }
+      var t=a[i]; a[i]=a[j]; a[j]=t;
+    }
+    return a;
+  }
+
+  function draw(){
+    var p=pool();
+    if(!p.length) return;
+    var picks=shuffle(p).slice(0,Math.min(4,p.length));
+    picks.forEach(function(n){ counts[n]=(counts[n]||0)+1; });
+    save(); renderSlots(picks); renderRoster(); updateHint();
+    var d=new Date(), pad=function(x){return (x<10?'0':'')+x;};
+    var stamp=d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+    recEl.textContent=stamp+'\t'+picks.map(function(n,i){return 'Q'+(i+1)+': '+n;}).join('\t');
+    noteEl.textContent='Drawn '+stamp+'. Every draw is independent of the last.';
+  }
+
+  drawBtn.addEventListener('click',draw);
+  document.getElementById('clearBtn').addEventListener('click',function(){
+    renderSlots(null); recEl.textContent='Nothing drawn yet.';
+    noteEl.textContent=names.length?'Ready.':'Paste the roster below, then draw.';
+  });
+  document.getElementById('saveBtn').addEventListener('click',function(){
+    names=namesEl.value.split('\n').map(function(s){return s.trim();})
+                 .filter(function(s){return s.length;});
+    out={}; save(); renderRoster(); updateHint();
+    noteEl.textContent=names.length+' on the roster. Ready.';
+  });
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var t=recEl.textContent;
+    if(navigator.clipboard) navigator.clipboard.writeText(t);
+    else { var ta=document.createElement('textarea'); ta.value=t; document.body.appendChild(ta);
+           ta.select(); document.execCommand('copy'); document.body.removeChild(ta); }
+    this.textContent='Copied'; var b=this;
+    setTimeout(function(){ b.textContent='Copy'; },1200);
+  });
+  document.getElementById('resetCountsBtn').addEventListener('click',function(){
+    if(!confirm('Reset all draw counts to zero?')) return;
+    counts={}; save(); renderRoster();
+  });
+
+  load(); renderSlots(null); renderRoster(); updateHint();
+  if(names.length) noteEl.textContent=names.length+' on the roster. Ready.';
+})();
+</script>
+</body>
+</html>

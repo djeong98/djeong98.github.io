@@ -27,4 +27,5 @@ The reasoning behind all of that, and how the term is graded, is in the syllabus
 <div class="card"><a href="topics.html">Topics &amp; Objectives</a><p>The fifteen weeks, and what you should be able to do with each.</p></div>
 <div class="card"><a href="assignments.html">Assignments</a><p>Deadlines, submission format, and how solutions should be presented.</p></div>
 <div class="card"><a href="policies.html">Policies</a><p>University policies, accommodations, and support resources.</p></div>
+<div class="card"><a href="draw.html">The draw</a><p>Four names, one to each problem. Names live in the browser, not on this site.</p></div>
 </div>
