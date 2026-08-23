@@ -4,7 +4,7 @@
 
 - They are how you learn the material. Class time is not a lecture, and the problems are where the reading turns into something you can use.
 - They are what you defend at the blackboard. One of the eight is drawn for you at the start of each meeting, and you do not know which.
-- They venture into areas related to this course but not covered explicitly in the notes.
+- They reach into material the notes do not cover.
 - They earn you credit toward the final grade.
 
 ## The weekly cycle
@@ -28,7 +28,7 @@ In the map weeks there is one subject per session rather than one topic per week
 
 ## The two lines
 
-Every submission opens and closes with one line, and both are **written without AI**.
+Every submission opens with one line and closes with another, both **written without AI**.
 
 **Opening.** The point in your solutions you were least able to verify.
 
@@ -73,5 +73,5 @@ Code, where a problem calls for it, is submitted alongside as a notebook or a sc
 
 - **Start early.** Some problems need thought or a conversation, by design. Office hours exist for that, and they are useless the day before a deadline.
 - **Read the notes before attempting the problems.** Going in cold is inefficient and defeats the purpose.
-- **Ask yourself whether each answer makes sense.** This catches subtle errors and it forces you to look at your own solution critically, which is the whole subject of this course.
+- **Ask yourself whether each answer makes sense.** This catches subtle errors and forces you to read your own solution critically, and reading your own work critically is the whole subject of this course.
 - **Study the official solutions even when you were right.** They may show you a route you did not consider.

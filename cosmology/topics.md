@@ -2,7 +2,7 @@
 
 ### What is covered, and what you should be able to do with it
 
-The list below is the plan for the term. The inclusion of specific topics is not guaranteed, and the order is tentative and will evolve as the semester progresses.
+The list below is the plan for the term. Topics and their order may change during the term.
 
 | Weeks | Phase | Primary deliverable |
 |---|---|---|
@@ -42,7 +42,7 @@ One topic per week across both meetings. Tuesday establishes the setup and the c
 | 5 | Thermodynamics in the expanding universe | Phase space in FRW and why $f$ is a scalar; cosmological dimming from Liouville; $n$, $\rho$, $P$ and $s$ from the distribution function; the two limits; the end of the antiparticle background; effective relativistic degrees of freedom; the neutrino temperature and the age of the universe |
 | 6 | Inflation | The flatness problem; the horizon problem; how much inflation; what inflation does not do; the inflaton; slow roll; two potentials; slow roll checked numerically |
 
-#### Week 2 — FRW geometry and kinematics
+#### Week 2: FRW geometry and kinematics
 #### Objectives
 
 - Students can state Hubble's law and prove that it is the unique expansion law consistent with homogeneity and isotropy, identifying which step requires which assumption.
@@ -52,7 +52,7 @@ One topic per week across both meetings. Tuesday establishes the setup and the c
 - Students can derive the cosmological redshift from the geodesic equation and obtain the same result independently from the properties of comoving observers.
 - Students can show that every particle species behaves as radiation at sufficiently early times.
 
-#### Week 3 — Friedmann equations and expansion history
+#### Week 3: Friedmann equations and expansion history
 #### Objectives
 
 - Students can show that homogeneity and isotropy force the energy-momentum tensor into perfect fluid form, and identify what is thereby excluded.
@@ -63,7 +63,7 @@ One topic per week across both meetings. Tuesday establishes the setup and the c
 - Students can determine the condition for accelerated expansion and identify which components satisfy it.
 - Students can integrate the Friedmann equation numerically for a given cosmology and establish that the result is correct.
 
-#### Week 4 — Age, horizons and distances
+#### Week 4: Age, horizons and distances
 #### Objectives
 
 - Students can compute the age of the universe and the look-back time, and state what the age must be compared against for the comparison to constrain anything.
@@ -72,7 +72,7 @@ One topic per week across both meetings. Tuesday establishes the setup and the c
 - Students can define the comoving, angular diameter and luminosity distances, compute each for a given cosmology, and account for the turnover in the angular diameter distance.
 - Students can prove the distance duality relation and identify what it assumes and what it does not.
 
-#### Week 5 — Thermodynamics in the expanding universe
+#### Week 5: Thermodynamics in the expanding universe
 #### Objectives
 
 - Students can construct the phase space of the FRW universe and explain why the distribution function is a scalar.
@@ -83,7 +83,7 @@ One topic per week across both meetings. Tuesday establishes the setup and the c
 - Students can derive the photon-to-neutrino temperature ratio from comoving entropy conservation and identify the ordering of events on which it depends.
 - Students can relate temperature, redshift and cosmic time, and assess the accuracy of the constant-$g_\star$ approximation.
 
-#### Week 6 — Inflation
+#### Week 6: Inflation
 #### Objectives
 
 - Students can state the flatness and horizon problems quantitatively and demonstrate that both require an early accelerated epoch.
@@ -127,7 +127,7 @@ The instructor is away. Meetings continue on the normal schedule with the TA mod
 
 ## Weeks 14–15: Capstone symposium
 
-Four sessions, twelve talks. Fifteen minutes and ten minutes of questions each.
+Four sessions, twelve talks. Fifteen minutes of talk, then ten of questions.
 
 ### Objectives
 

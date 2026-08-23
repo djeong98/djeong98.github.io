@@ -1,5 +1,5 @@
 # Syllabus
-### ASTRO/PHYS 545: Cosmology — AI-assisted scientific reasoning
+### ASTRO/PHYS 545 Cosmology · AI-assisted scientific reasoning
 
 **Term:** Fall 2026 | **Meetings:** Tue/Thu 10:35 – 11:50 am, 541 Davey | **Enrollment:** 12  
 **Instructor:** Donghui Jeong, 518 Davey, [djeong@psu.edu](mailto:djeong@psu.edu) · Office hours Tue 3:00 – 4:00 pm, or [by appointment](https://tinyurl.com/meetingdjeong)  
@@ -27,7 +27,7 @@ The work in the foundation weeks is therefore not to reproduce the notes. It is 
 
 We know the dark matter density to a per cent and we do not know what dark matter is. We know the dark energy density better than that and have no account of it whatsoever. We knew the baryon density to a per cent for twenty years while being unable to say where most of the baryons were, and that accounting closed only recently. And "the CMB is a blackbody" is a statement about a bound, measured in 1990, not improved since, and sitting three orders of magnitude above the distortion that $\Lambda$CDM predicts and nobody has been funded to look for.
 
-Each of these numbers is a statement about what the universe contains or how it began. Measuring them this accurately has done nothing to make the nature of dark matter or dark energy less elusive, and those remain among the hardest problems in modern physics. Precision and ignorance sit together here. A parameter carried without its physical content is not knowledge of anything, and it is the part of the work an AI already does better than you.
+Each of these numbers is a statement about what the universe contains or how it began. Measuring them this accurately has done nothing to say what dark matter or dark energy is, and those two questions remain among the hardest in modern physics. Precision and ignorance sit together here. A parameter carried without its physical content is not knowledge of anything, and it is the part of the work an AI already does better than you.
 
 ### What I am here for
 
@@ -37,7 +37,7 @@ The figure is exact, which is why I use it. An army is fast, tireless and obedie
 
 ### On being wrong in this room
 
-The format puts you at a blackboard in front of eleven other people, without notes, on a problem you may not have finished thinking about. You will be stuck there, publicly, more than once. That is not a side effect of the design; it is the design.
+The format puts you at a blackboard in front of eleven other people, on a problem you may not have finished thinking about. Your own solution is in your hand if you want it; what is being watched is whether you are reconstructing the argument or copying it. You will be stuck there, publicly, more than once. That is not a side effect of the design; it is the design.
 
 What you can do at a blackboard is a trained capacity and not a fixed one. It improves with the specific practice of doing it badly first, and the discomfort of not yet being able to do something is largely what improving feels like from the inside. If you arrive with a settled picture of what you are and are not good at, this term will be unpleasant and you will learn less than the person beside you who arrived willing to be visibly wrong. Leave the fixed picture at the door. It was never accurate anyway.
 
@@ -58,7 +58,7 @@ By the end of the term you can:
 3. **Literature to knowledge map.** Read a body of papers and extract the intellectual structure of a subject: what is claimed, what was measured, what is assumed, and what would overturn it.
 4. **Research initiation.** Identify a genuine gap, convert it into a research question, and execute the smallest piece of evidence that moves it forward.
 
-The goal is not a finished independent researcher in fifteen weeks. It is a student who can begin an independent scientific investigation.
+The goal is not a finished researcher in fifteen weeks. It is a student who can begin an independent scientific investigation.
 
 A specific list of what you should be able to do, organised by topic, is on the [Topics and Objectives](topics.html) page.
 
@@ -112,15 +112,13 @@ Monday's deadline is for the written solution. Being able to stand at a blackboa
 | Thursday | Class |
 | Friday | Final versions of both, with their repair histories |
 
-The two lines without AI are attached to each map, not to the week.
+**Two lines are written without AI**, one at each end of the submission. In the map weeks they attach to each map rather than to the week.
 
-**Two lines are written without AI**, one at each end of the submission.
-
-*Opening:* the point in your solutions you were least able to verify. Twelve such lines take two minutes to read and show the instructor where the class is collectively unsteady before anyone reaches the board, which is where the stress test is aimed.
+*Opening:* the point in your solutions you were least able to verify. Twelve such lines take two minutes to read and show the instructor, before anyone reaches the board, where the class is collectively unsteady; that is where the stress test is aimed.
 
 *Closing:* where AI was wrong, incomplete, or confidently vague this week, and how you found out. If it was not, say so; that claim is testable at the board. If you worked some problems without AI, note which.
 
-These two lines are where your judgment rather than your output is visible, and they are the only written record the course keeps of how you work.
+These two lines are the only written record the course keeps of how you work.
 
 **Preparing for the board.** Everything you present is written on the blackboard by hand, in eight minutes. Deciding what earns a place there is the central act of understanding in this course, and it is the one step AI cannot do for you: a solution you did not compress yourself does not fit on a board. Nothing about this preparation is collected. The board is the assessment.
 
@@ -154,11 +152,11 @@ Class time is the only resource that cannot be reproduced at a desk: twelve peop
 
 Four names are drawn at the start of every class, one to each segment. Everyone else enhances what goes on the board. There is no assigned challenger, no alternate and no rota: if you see something, say it.
 
-The draw is random and it is made in the room. Each draw is independent: taking the board on Tuesday does not remove you from Thursday's draw, and it is possible to be drawn twice in a week or not at all for three. With twelve of you the chance is one in three on any given day, and you do not know which of the four problems you would get. So you prepare all four, every time.
+The draw is random and it is made in the room. Each draw is independent: taking the board on Tuesday does not remove you from Thursday's draw, and it is possible to be drawn twice in a week or not at all for three. With twelve of you the chance is one in three on any given day, and you do not know which of the four you get. So you prepare all four, every time.
 
 **Presenter.** You reproduce the argument at the blackboard, state where each assumption enters, and mark what remains unresolved in your own understanding.
 
-**Everyone else.** Your job is to enhance what is on the board. Three kinds count.
+**Everyone else.** Three kinds of enhancement count.
 
 - **Securing it.** Naming an assumption that was used and not stated, a step that does not follow, a result quoted outside the range where it holds.
 - **Continuing it.** Picking up the derivation where the presenter stopped.
@@ -218,21 +216,21 @@ One topic per week across both meetings. Tuesday establishes the setup and the c
 
 Two sets of topics are deliberately absent.
 
-The classical cosmological tests (redshift drift, number counts, Olber's paradox, Alcock-Paczynski, optical depth) are applications of the week 4 machinery rather than foundations of it, and are set as a problem set instead of taking class time.
+The classical cosmological tests (redshift drift, number counts, Olbers' paradox, Alcock-Paczynski, optical depth) are applications of the week 4 machinery rather than foundations of it, and are set as a problem set instead of taking class time.
 
 Everything downstream of equilibrium thermodynamics (freeze-out, dark matter relic abundance, nucleosynthesis, recombination, linear perturbation theory) enters in the map phase as literature rather than as derivation. This is the largest single choice in the syllabus, and it is a choice rather than a compression. The standard curriculum marches through cosmic history deriving everything and arrives at the CMB power spectrum having spent a term on derivations most of you will never perform again.
 
-Note what this is not. Linear perturbation theory is not omitted. It appears in the evidence for dark matter, in how the initial conditions are measured, in every survey session, and in most of the papers you will read, and you will need to understand it well enough to tell whether a claim resting on it is sound. What you will not do here is work the derivation by hand.
+Note what this is not. Linear perturbation theory is not omitted. It appears in the evidence for dark matter, in how the initial conditions are measured, in every survey session, and in most of the papers you read, and you need to understand it well enough to tell whether a claim resting on it is sound. What you will not do here is work the derivation by hand.
 
-That distinction is the bet this course makes. Producing a result and being able to judge one are different skills, and the second is the one that has become scarce. If you are going into that area you will want to work through Dodelson and Schmidt (§14), and you will be in a better position to do it having spent a term deciding whether what you read is correct.
+That distinction is the bet this course makes. Producing a result and being able to judge one are different skills, and the second is the one that has become scarce. If you are going into that area, work through Dodelson and Schmidt (§14); a term spent deciding whether what you read is correct puts you in a better position to do it.
 
-**Computation.** At least one problem a week requires a numerical or symbolic calculation, verified against something you derived independently. The question is never whether the code runs. It is whether you can establish that a result you did not compute by hand is trustworthy, and it is the same question the final project asks with the answer unknown.
+**Computation.** At least one problem a week requires a numerical or symbolic calculation, verified against something you derived independently. The question is never whether the code runs. It is whether you can establish that a result you did not compute by hand is trustworthy, which is what the final project asks with the answer unknown.
 
 ### Problem sets
 
 Three, in weeks 2, 4 and 6, with the due date announced when each is assigned. These are separate from the weekly eight and they exist because of a limit in the class format.
 
-A board segment is eight minutes, so nothing that cannot be reproduced and defended in eight minutes can be one of the weekly problems, and the weekly set never asks you to sustain a calculation across an afternoon. A problem set does. The criterion is simply that it does not fit on a blackboard.
+A board segment is eight minutes, so a weekly problem has to be reproducible and defensible in that time, and the weekly set never asks you to sustain a calculation across an afternoon. A problem set does. The criterion is simply that it does not fit on a blackboard.
 
 One problem, not a set of exercises. The workflow is fixed:
 
@@ -250,9 +248,9 @@ Step 4 is where this is assessed. Step 3 is not. Step 1 exists so that Step 4 ha
 
 ## 7. Weeks 7–9 and 12–13: Knowledge maps
 
-Ten sessions, ten subjects, one subject per session and two a week. The instructor supplies a bounded paper set, two or three papers, for each. The map replaces the problem set as that session's deliverable.
+Ten sessions, ten subjects, one per session and two a week. The instructor supplies a bounded paper set, two or three papers, for each. The map replaces the problem set as that session's deliverable.
 
-Two subjects a week is a heavier reading load than the foundation weeks and a lighter writing one. The paper budget is what keeps it feasible, and it is stated rather than suggested.
+Two subjects a week is a heavier reading load than the foundation weeks carry, and a lighter writing one. The paper budget is what keeps it feasible, and it is stated rather than suggested.
 
 The goal is not three paper summaries. The goal is the structure of the subject: **paper-centric → idea-centric.**
 
@@ -311,7 +309,7 @@ Two requirements follow.
 
 **Synthesis.** Which assumption on today's board appeared more than once. Usually one assumption holds up half the subject, and it is visible only after all four segments are up.
 
-**Literature budget.** Each map has a stated paper budget, and you are not required to follow reference chains beyond it. Knowing when to stop reading and start thinking is under training here as much as anything else.
+**Literature budget.** Each map has a stated paper budget, and you are not required to follow reference chains beyond it. You are training here to know when to stop reading and start thinking, as much as anything else.
 
 ---
 
@@ -373,7 +371,7 @@ A prototype that failed and is correctly diagnosed scores above a prototype that
 | Problem sets (3) | 15% |
 | Final project: question, prototype, capstone talk | 30% |
 
-**Weekly work.** Correctness in the final version is a floor, and by then everyone should reach it: you have watched the material worked twice at a blackboard. The grade is carried by the repair record and by the two lines written without AI. A solution that was wrong and correctly diagnosed scores above one that was right and unexamined.
+**Weekly work.** Correctness in the final version is a floor, and by then everyone reaches it: you have watched the material worked twice at a blackboard. The grade is carried by the repair record and by the two lines written without AI. A solution that was wrong and correctly diagnosed scores above one that was right and unexamined.
 
 **Participation.** Board segments are assessed on three axes: what you chose to put on the board, whether you reproduced the argument or transcribed it, and how you handled the questions. Errors made and worked through at the board are not penalised. Reciting a memorised solution is. Enhancements from the floor are assessed on whether they did one of the three things in §4, not on how often you spoke. Attendance credit (§11) enters here.
 
@@ -442,7 +440,7 @@ Choose by your background and your taste. The following are all credible.
 
 **A Course in Cosmology: From Theory to Practice** (D. Huterer). Broad and current, and closest to the order this course takes.
 
-**Modern Cosmology** (S. Dodelson and F. Schmidt). Linear perturbation theory in detail and done well. The closing sections on statistics are also very good.
+**Modern Cosmology** (S. Dodelson and F. Schmidt). Linear perturbation theory in detail and done well. The closing sections on statistics are good too.
 
 **Cosmology** (D. Baumann). Described to me as a modernised Kolb and Turner. If you prefer theoretical clarity, this may suit you.
 

@@ -1,4 +1,4 @@
-# ASTRO/PHYS 545 — course site
+# ASTRO/PHYS 545 course site
 
 Static pages for `djeong98.github.io/cosmology/`. No Jekyll: the parent
 repository has `.nojekyll`, so what is committed is what is served.
