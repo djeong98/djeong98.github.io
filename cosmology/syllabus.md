@@ -182,7 +182,7 @@ The final version carries its own history: changes marked or shown as a diff, wi
 
 ## 5. Week 1: orientation
 
-The only week the instructor lectures.
+I take both meetings this week. It is the only week I do.
 
 **Reading:** Ch. 1. Physics review, natural and Planck and astronomical units, index notation.
 
