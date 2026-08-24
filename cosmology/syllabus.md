@@ -299,16 +299,16 @@ For a subject that is largely settled, segment 4 asks where the settling stops a
 
 #### Weeks 12–13: probes
 
-An instrument makes no claim about the universe, so the constituent segments do not apply to it. The map runs forward instead: from what the detector records, through the modelling, to the parameter, and then back to weeks 7–9 to see which of those claims it moves.
+An instrument makes no claim about the universe, so the constituent segments do not apply to it. The map runs forward instead: from what the detector records, through the modelling, to the number, and out to everything the same data turns out to be good for.
 
-1. **The observable.** What does the instrument physically record, and what quantity is that a proxy for. The distance between the two is the subject.
+1. **The purpose.** What was it built to measure. What the instrument physically records, what quantity that is a proxy for, and the distance between the two.
 
     DESI records the redshifts and angular positions of galaxies. The target is the matter density field. Galaxies are not the matter field; they are a biased, discrete, selection-dependent sample of it, and every parameter DESI reports comes through that gap.
-2. **The chain.** Every step from the recorded quantity to the reported number. Mark where a simulation enters, where a calibration enters, and where a prior enters. Say which steps are shared with the other probes on the list.
+2. **The chain.** Every step from the recorded quantity to the reported number. Mark where a simulation enters, where a calibration enters, and where a prior enters. Say which steps are shared with the other instruments on the list.
 3. **The systematics.** What corrupts the chain. Separate what more data fixes from what it does not, and state where the systematic floor sits relative to the statistical error at the end of the survey.
-4. **The verdict.** Which claim from weeks 7–9 does this probe actually cut, and by how much. Then say what it is blind to. Every design buys its sensitivity somewhere by giving up sensitivity elsewhere; name the trade.
+4. **The rest of the data.** What the same data supports that was not the reason for building it, and what this design cannot see in principle. The two lists usually come from the same choice.
 
-Segment 4 is the reason this block comes second. A probe is only interesting against a claim, and the claims are already on the wall from weeks 7–9.
+Segment 4 is where the block earns its place after weeks 7–9. Design documents carry the headline science; the byproducts are scattered across papers written years later, by people who did not build the thing.
 
 Every row on the list pairs instruments that are taking data with instruments that are not yet built, so much of the literature is design documents and forecasts. A forecast is not a measurement; it is a statement about what an instrument would achieve if the systematics behaved. Segment 3 is where that gets tested, and it is the segment AI is least able to supply, because the honest version of it is rarely written down.
 
