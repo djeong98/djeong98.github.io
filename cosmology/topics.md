@@ -15,7 +15,7 @@ The list below is the plan for the term. Topics and their order may change.
 
 ## Week 1: orientation
 
-The only week the instructor lectures.
+I take both meetings this week. It is the only week I do.
 
 Review of physics: elementary particles and their fundamental interactions. Unit systems: natural, Planck and astronomical units. Index notation. Basic observational properties of our universe.
 
