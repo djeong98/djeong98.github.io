@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102c3b">
+<meta name="robots" content="noindex">
+<title>The record · ASTRO/PHYS 545</title>
+<link rel="icon" href="../assets/images/favicon.svg" type="image/svg+xml">
+<style>
+:root{
+  --ink:#102c3b;--ink-deep:#0a202c;--ocean:#174d62;--teal:#1f6f78;
+  --aqua:#7fc8bd;--coral:#f28a6e;--cream:#f4f1e9;--paper:#fbfaf6;
+  --line:rgba(16,44,59,.16);--muted:#62727a;
+  --sans:"Avenir Next",Avenir,"Helvetica Neue",Helvetica,Arial,sans-serif;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);
+  -webkit-font-smoothing:antialiased;line-height:1.6}
+.site-header{background:var(--ink);color:var(--cream)}
+.header-inner{max-width:1400px;margin:0 auto;padding:.95rem 1.5rem;
+  display:flex;align-items:center;gap:1.2rem;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:.6rem;color:#fff;text-decoration:none}
+.brand-mark{width:22px;height:22px;position:relative;flex:none}
+.brand-orbit{position:absolute;inset:0;border:1px solid var(--aqua);border-radius:50%;
+  opacity:.75;transform:rotate(-18deg) scaleY(.55)}
+.brand-core{position:absolute;left:50%;top:50%;width:7px;height:7px;margin:-3.5px 0 0 -3.5px;
+  background:var(--aqua);border-radius:50%}
+.brand strong{display:block;font-size:.98rem;font-weight:600}
+.brand small{display:block;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--aqua);margin-top:.12rem}
+.site-header a.back{margin-left:auto;color:rgba(244,241,233,.72);text-decoration:none;font-size:.84rem}
+.site-header a.back:hover{color:#fff}
+
+main{max-width:1400px;margin:0 auto;padding:2rem 1.5rem 4rem}
+h1{font-size:1.7rem;font-weight:600;letter-spacing:-.015em;margin-bottom:.3rem}
+.sub{color:var(--muted);font-family:var(--serif);font-style:italic;margin-bottom:1.6rem}
+
+.controls{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+button{font-family:var(--sans);font-size:.88rem;font-weight:600;border-radius:8px;
+  padding:.55rem 1.1rem;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--teal);color:var(--teal)}
+.hint{font-size:.8rem;color:var(--muted)}
+
+.legend{display:flex;gap:1.4rem;flex-wrap:wrap;font-size:.82rem;color:var(--muted);
+  margin-bottom:1.2rem;align-items:center}
+.legend b{color:var(--ink);font-weight:600}
+.chip{display:inline-block;min-width:1.5rem;text-align:center;border:1px solid var(--line);
+  border-radius:5px;padding:.05rem .3rem;background:#fff;color:var(--ink);font-weight:600}
+
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
+table{border-collapse:separate;border-spacing:0;font-size:.82rem;min-width:100%}
+th,td{padding:0;text-align:center;white-space:nowrap}
+thead th{position:sticky;top:0;z-index:3;background:var(--cream);color:var(--muted);
+  font-size:.64rem;letter-spacing:.06em;text-transform:uppercase;font-weight:600;
+  padding:.5rem .25rem;border-bottom:1px solid var(--line)}
+thead th.wk{border-left:1px solid var(--line)}
+th.nm,td.nm{position:sticky;left:0;z-index:2;background:#fff;text-align:left;
+  padding:.35rem .8rem;border-right:1px solid var(--line);font-weight:600;min-width:150px}
+thead th.nm{z-index:4;background:var(--cream)}
+tbody tr:nth-child(even) td.nm{background:var(--paper)}
+tbody tr:nth-child(even) td{background:rgba(16,44,59,.025)}
+td.c{cursor:pointer;width:2.1rem;height:2.1rem;border-bottom:1px solid rgba(16,44,59,.07);
+  font-size:.9rem;line-height:1;color:var(--ocean);user-select:none}
+td.c.wk{border-left:1px solid var(--line)}
+td.c:hover{background:var(--cream)!important}
+td.c.both{color:var(--teal);font-weight:600}
+td.tot{font-variant-numeric:tabular-nums;padding:.35rem .6rem;border-left:1px solid var(--line);
+  color:var(--muted);font-size:.8rem}
+td.tot b{color:var(--ink)}
+td.att{font-variant-numeric:tabular-nums;padding:.35rem .6rem;cursor:pointer;
+  border-left:1px solid var(--line);font-weight:600}
+td.att.warn{color:var(--coral)}
+td.att.bad{background:#f8ded5;color:#8a3c22}
+
+.privacy{margin-top:2rem;padding:1rem 1.2rem;border-left:3px solid var(--coral);
+  background:#fff;border-radius:0 8px 8px 0;font-size:.85rem;color:var(--muted);max-width:70ch}
+.privacy strong{color:var(--ink)}
+.empty{padding:2.5rem 1.5rem;text-align:center;color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true"><span class="brand-orbit"></span><span class="brand-core"></span></span>
+      <span><strong>ASTRO/PHYS 545</strong><small>Cosmology · Penn State</small></span>
+    </a>
+    <a class="back" href="draw.html">← The draw</a>
+  </div>
+</header>
+
+<main>
+  <h1>The record</h1>
+  <p class="sub">A circle for taking the board, a check for an enhancement. Thirty meetings.</p>
+
+  <div class="controls">
+    <button id="copyBtn">Copy as TSV</button>
+    <button id="clearBtn">Clear the record</button>
+    <span class="hint" id="hint"></span>
+  </div>
+
+  <div class="legend">
+    <span><span class="chip">&nbsp;</span> nothing</span>
+    <span><span class="chip">○</span> took the board</span>
+    <span><span class="chip">✓</span> enhancement</span>
+    <span><span class="chip" style="color:var(--teal)">⊘</span> both</span>
+    <span><b>Click</b> a cell to cycle. <b>Click</b> a credit to spend one.</span>
+  </div>
+
+  <div class="wrap" id="wrap"></div>
+
+  <div class="privacy">
+    <p><strong>Names never leave this browser.</strong> The roster comes from the draw page, and the record is stored in this browser only. Nothing here is uploaded, and nothing here is in the published site. Open this page on the same machine and browser each time, and copy the TSV out whenever you want a backup.</p>
+  </div>
+</main>
+
+<script>
+(function(){
+  var RK='a545.roster', DK='a545.record', AK='a545.credit';
+  var N=30, MARKS=['','○','✓','⊘'];
+  var wrap=document.getElementById('wrap'), hint=document.getElementById('hint');
+
+  function load(k,d){ try{ var v=localStorage.getItem(k); return v?JSON.parse(v):d; }catch(e){ return d; } }
+  function save(k,v){ try{ localStorage.setItem(k,JSON.stringify(v)); }catch(e){} }
+
+  var roster=load(RK,[]);
+  var rec=load(DK,{});
+  var credit=load(AK,{});
+
+  function labels(){
+    var out=[];
+    for(var w=1;w<=15;w++){ out.push({t:'W'+w,d:'Tu',first:true}); out.push({t:'',d:'Th',first:false}); }
+    return out;
+  }
+
+  function render(){
+    if(!roster.length){
+      wrap.innerHTML='<p class="empty">No roster yet. Add the names on <a href="draw.html">the draw page</a>, then come back.</p>';
+      return;
+    }
+    var L=labels(), h='<table><thead><tr><th class="nm">Student</th>';
+    for(var j=0;j<N;j++){ h+='<th class="'+(L[j].first?'wk':'')+'">'+(L[j].t?L[j].t+'<br>':'')+L[j].d+'</th>'; }
+    h+='<th class="tot">○</th><th class="tot">✓</th><th class="tot">Credit</th></tr></thead><tbody>';
+    roster.forEach(function(name,i){
+      var row=rec[name]||[];
+      var circles=0,checks=0;
+      for(var j=0;j<N;j++){ var v=row[j]||0; if(v===1||v===3)circles++; if(v===2||v===3)checks++; }
+      var cr=(credit[name]===undefined)?3:credit[name];
+      h+='<tr><td class="nm">'+esc(name)+'</td>';
+      for(var j=0;j<N;j++){
+        var v=row[j]||0;
+        h+='<td class="c'+(L[j].first?' wk':'')+(v===3?' both':'')+'" data-i="'+i+'" data-j="'+j+'">'+MARKS[v]+'</td>';
+      }
+      h+='<td class="tot"><b>'+circles+'</b></td><td class="tot"><b>'+checks+'</b></td>';
+      h+='<td class="att'+(cr<=1?' bad':(cr===2?' warn':''))+'" data-cr="'+i+'">'+cr+'</td></tr>';
+    });
+    h+='</tbody></table>';
+    wrap.innerHTML=h;
+  }
+
+  function esc(s){ return String(s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c];}); }
+
+  wrap.addEventListener('click',function(e){
+    var td=e.target.closest('td');
+    if(!td) return;
+    if(td.dataset.j!==undefined){
+      var name=roster[+td.dataset.i], j=+td.dataset.j;
+      var row=rec[name]||(rec[name]=new Array(N).fill(0));
+      row[j]=((row[j]||0)+1)%4;
+      save(DK,rec); render();
+    } else if(td.dataset.cr!==undefined){
+      var nm=roster[+td.dataset.cr];
+      var cur=(credit[nm]===undefined)?3:credit[nm];
+      credit[nm]=cur>0?cur-1:3;
+      save(AK,credit); render();
+    }
+  });
+
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var L=labels(), head=['Student'];
+    for(var j=0;j<N;j++){ head.push((L[j].t||'W'+Math.ceil((j+1)/2))+L[j].d); }
+    head.push('circles','checks','credit');
+    var lines=[head.join('\t')];
+    roster.forEach(function(name){
+      var row=rec[name]||[], c=0,k=0, cells=[name];
+      for(var j=0;j<N;j++){ var v=row[j]||0; if(v===1||v===3)c++; if(v===2||v===3)k++; cells.push(MARKS[v]); }
+      cells.push(c,k,(credit[name]===undefined)?3:credit[name]);
+      lines.push(cells.join('\t'));
+    });
+    var t=lines.join('\n');
+    if(navigator.clipboard){ navigator.clipboard.writeText(t); }
+    hint.textContent='Copied '+roster.length+' rows.';
+    setTimeout(function(){hint.textContent='';},2500);
+  });
+
+  document.getElementById('clearBtn').addEventListener('click',function(){
+    if(!confirm('Clear every mark and reset all credits?')) return;
+    rec={}; credit={}; save(DK,rec); save(AK,credit); render();
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
