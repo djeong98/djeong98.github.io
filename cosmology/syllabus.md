@@ -375,6 +375,8 @@ The last item is why the survey sessions of weeks 12–13 come where they do. "W
 
 A failed prototype, correctly diagnosed, is a result. A successful one you cannot explain is not.
 
+**The report is due at midnight on the Monday of week 14**, from everyone, whether you talk that week or the next. The work stops for the whole room at the same moment, and the two weeks of talks are given on finished projects rather than on projects still moving. It covers the same ground as the talk, at the length that ground takes.
+
 ---
 
 ## 10. Assessment
@@ -442,6 +444,7 @@ Every submission carries your name and your responsibility.
 | Week 9, Thursday noon | The research question, revised against my written reply | Unrestricted |
 | Weeks 10–11, weekly | Progress report to the TA | Unrestricted |
 | End of week 11 | Question, minimal evidence, prototype with its checks | Unrestricted |
+| Week 14, Monday midnight | Final project report, from everyone | Unrestricted |
 | Weeks 14–15 | Capstone talk | Unrestricted |
 
 ---
