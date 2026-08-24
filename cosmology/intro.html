@@ -237,7 +237,7 @@ section.dark .big{color:var(--aqua)}
         <span><i class="sw" style="background:var(--aqua)"></i> What today actually showed</span>
       </div>
     </div>
-    <p class="note" style="margin-top:1.5rem">Four names drawn at the start of class, one to each problem. So you prepare all four.</p>
+    <p class="note" style="margin-top:1.5rem">Four names drawn at the start of class, one to each problem.<br> So you prepare all four.</p>
   </div>
 </section>
 
@@ -452,6 +452,7 @@ section.dark .big{color:var(--aqua)}
     i=Math.max(0,Math.min(slides.length-1,n));
     slides[i].scrollIntoView({behavior:'smooth'});
     cur.textContent=i+1;
+    remember();
     if(!hid){hint.classList.add('gone');hid=true;}
   }
   document.addEventListener('keydown',function(e){
@@ -469,14 +470,23 @@ section.dark .big{color:var(--aqua)}
              if(rq){ var p=rq.call(el); if(p&&p.catch){p.catch(function(){});} } }
     }
   });
+  function remember(){
+    try{ history.replaceState(null,'','#'+(i+1)); }catch(e){}
+  }
   var t;
   deck.addEventListener('scroll',function(){
     clearTimeout(t);
     t=setTimeout(function(){
       var n=Math.round(deck.scrollTop/window.innerHeight);
-      if(n!==i){i=n;cur.textContent=Math.min(i+1,slides.length);}
+      if(n!==i){i=n;cur.textContent=Math.min(i+1,slides.length);remember();}
     },90);
   });
+  var start=parseInt((location.hash||'').replace('#',''),10);
+  if(start>=1&&start<=slides.length){
+    i=start-1;
+    deck.scrollTop=i*window.innerHeight;
+    cur.textContent=i+1;
+  }
 })();
 </script>
 </body>
