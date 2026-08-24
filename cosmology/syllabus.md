@@ -311,7 +311,7 @@ The failure mode of this phase is not error but fabrication. AI produces fluent 
 
 The instructor is away. Class meetings continue on the normal schedule, run by the students with the TA moderating. You arrive with the research question approved at the end of week 9 and you leave with a prototype.
 
-**Clinic sessions (4 meetings).** The class divides across the four meetings, roughly twenty-five minutes each, and you put your question and prototype plan on the board while everyone else challenges. Every student is on the board once. The format is the one practised for nine weeks and it runs without the instructor.
+**Clinic sessions (4 meetings).** The class divides across each pair of meetings, so everyone is on the board twice. In week 10 you put up your question and the papers you found, and the room builds the plan with you: which part of this can be finished in two weeks. In week 11 you show what the plan turned into, what the prototype does, and what it does not yet do. The format is the one practised for nine weeks and it runs without the instructor.
 
 **Weekly progress report to the TA**, who uses AI to triage completeness, conceptual problems, unstated assumptions, questionable claims, and next steps, and returns written feedback.
 
@@ -331,7 +331,7 @@ You have been answering this all term: in week 3 against the Friedmann equations
 2. **The smallest piece of evidence that would move it forward**, and whether your prototype produced it
 3. The prototype, with the checks you ran on it
 
-Item 2 is load-bearing. Two weeks with a research topic and an AI reliably produces a six-month programme. The standing challenger question in every clinic is: which part of this can actually be finished in two weeks?
+Item 2 is load-bearing. Two weeks with a research topic and an AI reliably produces a six-month programme, which is why the week 10 board is spent cutting one down.
 
 ---
 
