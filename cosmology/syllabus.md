@@ -274,11 +274,17 @@ Three paper summaries are not a map. What you want is the structure of the subje
 
 The first block is ordered by decreasing knowledge, so the sessions open progressively: by week 9 you are in territory nobody has settled. Each subject there ends with a physical claim and the measurement standing behind it. The second block is what will sharpen those claims or break them, and it closes where the first block ended, on the initial conditions.
 
-Your project topic, settled at the end of week 9, need not come from this list, and the four subjects of weeks 12–13 are not offered as candidates. The list exists to give you a field to practise on, not to constrain what you work on.
+Approving a question takes a round trip, and I leave at the end of week 9, so the exchange happens inside it. You submit the corner you are working in by noon on the Friday of week 8, I reply to each of you in writing before the Tuesday of week 9, and the revised question is due that Thursday at noon. I approve it in class the same day.
+
+Your project topic need not come from this list, and the four subjects of weeks 12–13 are not offered as candidates. The list exists to give you a field to practise on, not to constrain what you work on.
 
 ### The four segments
 
-The board accumulates into a map. Segment 1 writes the claim at the centre; segment 2 draws the arrows from what was measured to what was inferred; segment 3 marks which of those arrows are contested; segment 4 marks what would cut them. I photograph the board at the end and post it to Canvas; that photograph is the map, and there is no other copy of it.
+The board accumulates into a map, and I photograph it at the end and post it to Canvas; that photograph is the map, and there is no other copy of it. What the four segments are depends on the block. A constituent is something the universe contains, and the map asks what we claim about it. A probe is an instrument for making such claims, and the map asks what it can settle.
+
+#### Weeks 7–9: constituents
+
+Segment 1 writes the claim at the centre; segment 2 draws the arrows from what was measured to what was inferred; segment 3 marks which of those arrows are contested; segment 4 marks what would cut them.
 
 1. **The claim.** What does this subject assert about the universe, stated as a physical proposition that could be false. A number stands behind it; say what the number is a statement about and what its precision buys.
 
@@ -290,6 +296,21 @@ The board accumulates into a map. Segment 1 writes the claim at the centre; segm
 Segment 3 cannot be done without segment 2, and segment 4 cannot be done without segment 3. Separating claim from measurement from assumption is most of what it takes to read an observational paper.
 
 For a subject that is largely settled, segment 4 asks where the settling stops and what depends on that boundary. Finding the frontier of a solved field is harder than finding the controversy in a contested one, and most real research gaps live there.
+
+#### Weeks 12–13: probes
+
+An instrument makes no claim about the universe, so the constituent segments do not apply to it. The map runs forward instead: from what the detector records, through the modelling, to the parameter, and then back to weeks 7–9 to see which of those claims it moves.
+
+1. **The observable.** What does the instrument physically record, and what quantity is that a proxy for. The distance between the two is the subject.
+
+    DESI records the redshifts and angular positions of galaxies. The target is the matter density field. Galaxies are not the matter field; they are a biased, discrete, selection-dependent sample of it, and every parameter DESI reports comes through that gap.
+2. **The chain.** Every step from the recorded quantity to the reported number. Mark where a simulation enters, where a calibration enters, and where a prior enters. Say which steps are shared with the other probes on the list.
+3. **The systematics.** What corrupts the chain. Separate what more data fixes from what it does not, and state where the systematic floor sits relative to the statistical error at the end of the survey.
+4. **The verdict.** Which claim from weeks 7–9 does this probe actually cut, and by how much. Then say what it is blind to. Every design buys its sensitivity somewhere by giving up sensitivity elsewhere; name the trade.
+
+Segment 4 is the reason this block comes second. A probe is only interesting against a claim, and the claims are already on the wall from weeks 7–9.
+
+Every row on the list pairs instruments that are taking data with instruments that are not yet built, so much of the literature is design documents and forecasts. A forecast is not a measurement; it is a statement about what an instrument would achieve if the systematics behaved. Segment 3 is where that gets tested, and it is the segment AI is least able to supply, because the honest version of it is rarely written down.
 
 ### Attribution
 
@@ -417,7 +438,8 @@ Every submission carries your name and your responsibility.
 | Monday and Wednesday, noon | Map weeks: the map for the next session | Unrestricted, except the two lines |
 | Friday | Final versions, with their repair histories | Unrestricted |
 | Weeks 2, 4, 6 | Problem set: baseline, solution, reflection | Mixed (§6) |
-| End of week 9 | Research question, approved before the instructor's departure | Unrestricted |
+| Week 8, Friday noon | The corner: one paragraph on what you are looking at and why it is not settled | Unrestricted |
+| Week 9, Thursday noon | The research question, revised against my written reply | Unrestricted |
 | Weeks 10–11, weekly | Progress report to the TA | Unrestricted |
 | End of week 11 | Question, minimal evidence, prototype with its checks | Unrestricted |
 | Weeks 14–15 | Capstone talk | Unrestricted |
