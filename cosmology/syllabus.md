@@ -386,9 +386,9 @@ A failed prototype, correctly diagnosed, is a result. A successful one you canno
 | Problem sets (3) | 15% |
 | Final project: question, prototype, capstone talk | 30% |
 
-**Weekly work.** Correctness in the final version is a floor and not the grade: by then you have watched the material worked twice at a blackboard. What is graded is the repair record and the two lines written without AI. A solution that was wrong and correctly diagnosed scores above one that was right and unexamined.
+**Weekly work.** The TA grades the Friday version, which you write having watched the material worked twice at a blackboard. It is expected to be correct, and correctness is marked. What separates one from another is the repair record and the two lines written without AI: a solution that was wrong and correctly diagnosed scores above one that was right and unexamined.
 
-**Participation.** Board segments are assessed on three axes: what you chose to put on the board, whether you reproduced the argument or transcribed it, and how you handled the questions. Errors made and worked through at the board are not penalised. Reciting a memorised solution is. Enhancements from the floor are assessed on whether they did one of the three things in §4, not on how often you spoke. Attendance credit (§11) enters here.
+**Participation.** This is the record from §4 and nothing else: a circle for each segment you take, a check for each enhancement. The draw sets the circles, so they even out; the checks are where the variation is. What earns one is any of the three things in §4, judged by whether it moved the argument and not by how often you spoke. Errors made and worked through at the board cost nothing. Reciting a memorised solution earns a circle and no more. Attendance credit (§11) enters here.
 
 **Problem sets.** The interaction reflection carries the majority of the weight.
 
