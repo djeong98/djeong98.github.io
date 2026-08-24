@@ -96,6 +96,8 @@ td.att.bad{background:#f8ded5;color:#8a3c22}
   <p class="sub">A circle for taking the board, a check for an enhancement. Thirty meetings.</p>
 
   <div class="controls">
+    <button id="linkBtn">Link a file</button>
+    <button id="saveBtn">Save now</button>
     <button id="copyBtn">Copy as TSV</button>
     <button id="clearBtn">Clear the record</button>
     <span class="hint" id="hint"></span>
@@ -112,7 +114,8 @@ td.att.bad{background:#f8ded5;color:#8a3c22}
   <div class="wrap" id="wrap"></div>
 
   <div class="privacy">
-    <p><strong>Names never leave this browser.</strong> The roster comes from the draw page, and the record is stored in this browser only. Nothing here is uploaded, and nothing here is in the published site. Open this page on the same machine and browser each time, and copy the TSV out whenever you want a backup.</p>
+    <p><strong>Names never leave this browser.</strong> The roster comes from the draw page, and the record is stored in this browser only. Nothing here is uploaded, and nothing here is in the published site.</p>
+    <p style="margin-top:.7rem"><strong>Link a file</strong> once and every mark after that is written straight to a <code>.tsv</code> on your disk, which is the copy that survives a cleared browser. Chrome asks permission again after a restart: open this page, click <strong>Save now</strong>, and allow it. Put the file in a folder that syncs and you have a backup as well.</p>
   </div>
 </main>
 
@@ -169,16 +172,16 @@ td.att.bad{background:#f8ded5;color:#8a3c22}
       var name=roster[+td.dataset.i], j=+td.dataset.j;
       var row=rec[name]||(rec[name]=new Array(N).fill(0));
       row[j]=((row[j]||0)+1)%4;
-      save(DK,rec); render();
+      save(DK,rec); render(); autosave();
     } else if(td.dataset.cr!==undefined){
       var nm=roster[+td.dataset.cr];
       var cur=(credit[nm]===undefined)?3:credit[nm];
       credit[nm]=cur>0?cur-1:3;
-      save(AK,credit); render();
+      save(AK,credit); render(); autosave();
     }
   });
 
-  document.getElementById('copyBtn').addEventListener('click',function(){
+  function tsv(){
     var L=labels(), head=['Student'];
     for(var j=0;j<N;j++){ head.push((L[j].t||'W'+Math.ceil((j+1)/2))+L[j].d); }
     head.push('circles','checks','credit');
@@ -189,11 +192,78 @@ td.att.bad{background:#f8ded5;color:#8a3c22}
       cells.push(c,k,(credit[name]===undefined)?3:credit[name]);
       lines.push(cells.join('\t'));
     });
-    var t=lines.join('\n');
-    if(navigator.clipboard){ navigator.clipboard.writeText(t); }
-    hint.textContent='Copied '+roster.length+' rows.';
-    setTimeout(function(){hint.textContent='';},2500);
+    return lines.join('\n')+'\n';
+  }
+
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    if(navigator.clipboard){ navigator.clipboard.writeText(tsv()); }
+    say('Copied '+roster.length+' rows.');
   });
+
+  /* ---- writing to a real file on disk ---- */
+  var handle=null, saveTimer=null;
+  function say(t){ hint.textContent=t; clearTimeout(say._t); say._t=setTimeout(function(){hint.textContent='';},3000); }
+
+  function db(){ return new Promise(function(res,rej){
+    var r=indexedDB.open('a545',1);
+    r.onupgradeneeded=function(e){ e.target.result.createObjectStore('kv'); };
+    r.onsuccess=function(e){ res(e.target.result); }; r.onerror=rej;
+  }); }
+  function kv(mode,fn){ return db().then(function(d){ return new Promise(function(res,rej){
+    var t=d.transaction('kv',mode), rq=fn(t.objectStore('kv'));
+    rq.onsuccess=function(){ res(rq.result); }; rq.onerror=rej;
+  }); }); }
+
+  function ensure(prompt){
+    if(!handle) return Promise.resolve(false);
+    var o={mode:'readwrite'};
+    return handle.queryPermission(o).then(function(p){
+      if(p==='granted') return true;
+      if(!prompt) return false;
+      return handle.requestPermission(o).then(function(q){ return q==='granted'; });
+    });
+  }
+
+  function writeOut(prompt){
+    return ensure(prompt).then(function(ok){
+      if(!ok){ if(prompt) say('Permission denied.'); return; }
+      return handle.createWritable().then(function(w){
+        return w.write(tsv()).then(function(){ return w.close(); });
+      }).then(function(){
+        say('Saved to '+handle.name+' at '+new Date().toLocaleTimeString());
+      });
+    }).catch(function(){ say('Could not write to the file.'); });
+  }
+
+  function autosave(){ if(!handle) return; clearTimeout(saveTimer); saveTimer=setTimeout(function(){ writeOut(false); },800); }
+
+  document.getElementById('linkBtn').addEventListener('click',function(){
+    if(!window.showSaveFilePicker){
+      var b=new Blob([tsv()],{type:'text/tab-separated-values'});
+      var a=document.createElement('a'); a.href=URL.createObjectURL(b);
+      a.download='a545-record.tsv'; a.click();
+      say('This browser cannot write in place; downloaded instead.');
+      return;
+    }
+    window.showSaveFilePicker({
+      suggestedName:'a545-record.tsv',
+      types:[{description:'Tab separated',accept:{'text/tab-separated-values':['.tsv']}}]
+    }).then(function(h){
+      handle=h;
+      return kv('readwrite',function(s){ return s.put(h,'handle'); }).then(function(){ return writeOut(true); });
+    }).catch(function(){});
+  });
+
+  document.getElementById('saveBtn').addEventListener('click',function(){
+    if(!handle){ say('Link a file first.'); return; }
+    writeOut(true);
+  });
+
+  if(window.indexedDB){
+    kv('readonly',function(s){ return s.get('handle'); }).then(function(h){
+      if(h){ handle=h; say('Linked to '+h.name+'. Click Save now to reconnect.'); }
+    }).catch(function(){});
+  }
 
   document.getElementById('clearBtn').addEventListener('click',function(){
     if(!confirm('Clear every mark and reset all credits?')) return;
