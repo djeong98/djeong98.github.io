@@ -274,7 +274,7 @@ Three paper summaries are not a map. What you want is the structure of the subje
 
 The first block is ordered by decreasing knowledge, so the sessions open progressively: by week 9 you are in territory nobody has settled. Each subject there ends with a physical claim and the measurement standing behind it. The second block is what will sharpen those claims or break them, and it closes where the first block ended, on the initial conditions.
 
-Approving a question takes a round trip, and I leave at the end of week 9, so the exchange happens inside it. You submit the corner you are working in by noon on the Friday of week 8, I reply to each of you in writing before the Tuesday of week 9, and the revised question is due that Thursday at noon. I approve it in class the same day.
+Approving a question takes a round trip, and I leave at the end of week 9, so the exchange happens inside it. You submit the corner you are working in by noon on the Friday of week 8, I reply to each of you in writing before the Tuesday of week 9, and the revised question is due that Thursday at noon. I approve it in writing before I leave. None of this uses class time.
 
 Your project topic need not come from this list, and the four subjects of weeks 12–13 are not offered as candidates. The list exists to give you a field to practise on, not to constrain what you work on.
 
