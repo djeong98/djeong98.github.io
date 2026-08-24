@@ -358,7 +358,7 @@ Item 2 is load-bearing. Two weeks with a research topic and an AI reliably produ
 
 ## 9. Weeks 14–15: Capstone symposium
 
-Four sessions, one talk each. Fifteen minutes and ten of questions, adjusted to the final enrolment.
+Four sessions, three talks in each. Fifteen minutes and ten of questions, adjusted to the final enrolment.
 
 The talk is not judged on how much you produced. It is judged on whether it is a research talk:
 
@@ -384,7 +384,7 @@ A failed prototype, correctly diagnosed, is a result. A successful one you canno
 | Component | Weight |
 |---|---|
 | Weekly problems and maps, with their repairs | 25% |
-| Class participation: presenter, challenger, attendance | 30% |
+| Class participation: the board record and attendance | 30% |
 | Problem sets (3) | 15% |
 | Final project: question, prototype, capstone talk | 30% |
 
