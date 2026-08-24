@@ -98,6 +98,7 @@ td.att.bad{background:#f8ded5;color:#8a3c22}
   <div class="controls">
     <button id="linkBtn">Link a file</button>
     <button id="saveBtn">Save now</button>
+    <button id="loadBtn">Load from file</button>
     <button id="copyBtn">Copy as TSV</button>
     <button id="clearBtn">Clear the record</button>
     <span class="hint" id="hint"></span>
@@ -257,6 +258,32 @@ td.att.bad{background:#f8ded5;color:#8a3c22}
   document.getElementById('saveBtn').addEventListener('click',function(){
     if(!handle){ say('Link a file first.'); return; }
     writeOut(true);
+  });
+
+  document.getElementById('loadBtn').addEventListener('click',function(){
+    if(!handle){ say('Link a file first.'); return; }
+    if(roster.length && !confirm('Replace the roster and every mark in this browser with what is in '+handle.name+'?')) return;
+    ensure(true).then(function(ok){
+      if(!ok){ say('Permission denied.'); return; }
+      return handle.getFile().then(function(f){ return f.text(); }).then(function(txt){
+        var rows=txt.replace(/\r/g,'').split('\n').filter(function(s){return s.length;});
+        if(rows.length<2){ say('That file has no rows.'); return; }
+        var names=[], r2={}, c2={};
+        rows.slice(1).forEach(function(line){
+          var c=line.split('\t'), nm=c[0].trim();
+          if(!nm) return;
+          names.push(nm);
+          var row=new Array(N).fill(0);
+          for(var j=0;j<N;j++){ var k=MARKS.indexOf((c[j+1]||'').trim()); row[j]=k>0?k:0; }
+          r2[nm]=row;
+          var cr=parseInt(c[N+3],10); c2[nm]=isNaN(cr)?3:cr;
+        });
+        roster=names; rec=r2; credit=c2;
+        save(RK,roster); save(DK,rec); save(AK,credit);
+        render();
+        say('Loaded '+names.length+' students. The draw page reads the same roster.');
+      });
+    }).catch(function(){ say('Could not read the file.'); });
   });
 
   if(window.indexedDB){
