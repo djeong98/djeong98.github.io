@@ -46,7 +46,9 @@ h3{font-size:clamp(1.05rem,1.9vw,1.35rem);font-weight:600;color:var(--ocean);
 p{font-size:clamp(1rem,1.55vw,1.22rem);line-height:1.6;max-width:52ch;
   margin-bottom:1rem;font-family:var(--serif)}
 p.lede{font-size:clamp(1.1rem,2vw,1.5rem);color:var(--muted);max-width:46ch}
-.note{font-family:var(--sans);font-size:.9rem;color:var(--muted);max-width:60ch}
+.note{font-family:var(--sans);font-size:.9rem;color:var(--muted);max-width:60ch;
+  text-wrap:pretty}
+h1,h2,h3,.quote,.big-line{text-wrap:balance}
 .phases{display:grid;grid-template-columns:auto 1fr;gap:.55rem 1.4rem;
   font-family:var(--sans);font-size:.9rem;color:var(--muted);max-width:66ch}
 .phases dt{color:var(--teal);font-weight:600;white-space:nowrap}
@@ -186,11 +188,12 @@ section.dark .big{color:var(--aqua)}
   <div class="inner">
     <p class="eyebrow">What we practise</p>
     <h2 style="margin-bottom:2.5rem">One loop, every week,<br>for fifteen weeks.</h2>
-    <p class="quote" style="max-width:40ch;color:var(--ocean)">Think → Ask AI → Inspect → Challenge → Verify → Revise → Synthesize → Ask the next question.</p>
-    <p class="note" style="margin-top:2.5rem;margin-bottom:.9rem">Three times over, on material that is progressively less well defined.</p>
+    <p class="quote" style="max-width:48ch;color:var(--ocean)">Think → Ask AI → Inspect → Challenge →<br>Verify → Revise → Synthesize → Ask the next question.</p>
+    <p class="note" style="margin-top:2.5rem;margin-bottom:.9rem">The loop never changes. What changes is how well defined the material is, and how much of it is yours.</p>
     <dl class="phases">
       <dt>Weeks 2–6</dt><dd><strong>Foundations.</strong> Problems whose answers are known.</dd>
       <dt>Weeks 7–9</dt><dd><strong>Constituents.</strong> What the universe contains, and how firmly.</dd>
+      <dt>Weeks 10–11</dt><dd><strong>The clinic.</strong> The same loop, run on your own question.</dd>
       <dt>Weeks 12–13</dt><dd><strong>Probes.</strong> The instruments that will sharpen those claims or break them.</dd>
       <dt>Weeks 14–15</dt><dd><strong>The final project.</strong> One small corner of that space, mapped in depth, and one step past its edge.</dd>
     </dl>
