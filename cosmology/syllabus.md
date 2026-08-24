@@ -190,7 +190,7 @@ Conventions fixed here are used for fifteen weeks: $\hbar=c=k_B=1$ and how to re
 
 **Tuesday.** Lecture. A practice problem is distributed:
 
-> Estimate the temperature at which the universe became neutral. Two numbers are available to you: the binding energy of hydrogen, 13.6 eV, and the ratio of photons to baryons, roughly $10^9$. Use both, and say what each one does. Then say what you would need in order to do better than an estimate.
+> Estimate the temperature at which the universe became neutral. Two numbers are available to you: the binding energy of hydrogen, 13.6 eV, and the ratio of photons to baryons, roughly $10^9$. Use both, and say what each one does and where it comes from. Then say what you would need in order to do better than an estimate.
 
 Not graded. It is a rehearsal for the submission format, including the two lines, and for what happens at the board.
 
