@@ -460,28 +460,28 @@ Choose by your background and your taste. The following are all credible.
 
 ### Recent
 
-**A Course in Cosmology: From Theory to Practice** (D. Huterer). Broad and current, and closest to the order this course takes.
+**A Course in Cosmology: From Theory to Practice** (D. Huterer) · [PSU Libraries](https://catalog.libraries.psu.edu/catalog?search_field=all_fields&q=Huterer+Course+in+Cosmology). Broad and current, and closest to the order this course takes.
 
-**Modern Cosmology** (S. Dodelson and F. Schmidt). Linear perturbation theory in detail and done well. The closing sections on statistics are good too.
+**Modern Cosmology** (S. Dodelson and F. Schmidt) · [PSU Libraries](https://catalog.libraries.psu.edu/catalog?search_field=all_fields&q=Dodelson+Schmidt+Modern+Cosmology). Linear perturbation theory in detail and done well. The closing sections on statistics are good too.
 
-**Cosmology** (D. Baumann). Described to me as a modernised Kolb and Turner. If you prefer theoretical clarity, this may suit you.
+**Cosmology** (D. Baumann) · [PSU Libraries](https://catalog.libraries.psu.edu/catalog?search_field=all_fields&q=Baumann+Cosmology). Described to me as a modernised Kolb and Turner. If you prefer theoretical clarity, this may suit you.
 
-**Particle Cosmology and Astrophysics** (D. Hooper). Better suited to students coming from particle physics.
+**Particle Cosmology and Astrophysics** (D. Hooper) · [PSU Libraries](https://catalog.libraries.psu.edu/catalog?search_field=all_fields&q=Hooper+Particle+Cosmology+Astrophysics). Better suited to students coming from particle physics.
 
 ### From the 2010s
 
-**Cosmology** (S. Weinberg). A great book: insightful, accurate, clear. One caveat, that the notation differs from most others. Contains an analytic approximation for the CMB power spectrum.
+**Cosmology** (S. Weinberg) · [PSU Libraries](https://catalog.libraries.psu.edu/catalog?search_field=all_fields&q=Weinberg+Cosmology). A great book: insightful, accurate, clear. One caveat, that the notation differs from most others. Contains an analytic approximation for the CMB power spectrum.
 
-**Physical Foundations of Cosmology** (V. Mukhanov). The chapters on nucleosynthesis, inflationary perturbations and the CMB power spectrum are excellent. Everything is done as analytically as it can be.
+**Physical Foundations of Cosmology** (V. Mukhanov) · [PSU Libraries](https://catalog.libraries.psu.edu/catalog/34842076). The chapters on nucleosynthesis, inflationary perturbations and the CMB power spectrum are excellent. Everything is done as analytically as it can be.
 
-**The Primordial Density Perturbation** (D. Lyth and A. Liddle). Focused on how density perturbations are generated and how they become observables, including primordial non-Gaussianity.
+**The Primordial Density Perturbation** (D. Lyth and A. Liddle) · [PSU Libraries](https://catalog.libraries.psu.edu/catalog?search_field=all_fields&q=Lyth+Liddle+Primordial+Density+Perturbation). Focused on how density perturbations are generated and how they become observables, including primordial non-Gaussianity.
 
-**Galaxy Formation and Evolution** (H. Mo, F. van den Bosch, S. White). Essentially everything from inflation to galaxy formation. The galaxy formation chapters are particularly useful.
+**Galaxy Formation and Evolution** (H. Mo, F. van den Bosch, S. White) · [PSU Libraries](https://catalog.libraries.psu.edu/catalog?search_field=all_fields&q=Mo+van+den+Bosch+White+Galaxy+Formation+Evolution). Essentially everything from inflation to galaxy formation. The galaxy formation chapters are particularly useful.
 
 ### Classics
 
-**Principles of Physical Cosmology** (P. J. E. Peebles). The classic. The classical cosmological tests are explored particularly well, and the later sections are organised by subject so you can move between them.
+**Principles of Physical Cosmology** (P. J. E. Peebles) · [PSU Libraries](https://catalog.libraries.psu.edu/catalog?search_field=all_fields&q=Peebles+Principles+of+Physical+Cosmology). The classic. The classical cosmological tests are explored particularly well, and the later sections are organised by subject so you can move between them.
 
-**Cosmological Physics** (J. Peacock). A good reference for the wider subject, including AGN and galaxy formation.
+**Cosmological Physics** (J. Peacock) · [PSU Libraries](https://catalog.libraries.psu.edu/catalog?search_field=all_fields&q=Peacock+Cosmological+Physics). A good reference for the wider subject, including AGN and galaxy formation.
 
-**The Early Universe** (E. W. Kolb and M. S. Turner). The classic text on early universe theory and the thermal history.
+**The Early Universe** (E. W. Kolb and M. S. Turner) · [PSU Libraries](https://catalog.libraries.psu.edu/catalog?search_field=all_fields&q=Kolb+Turner+Early+Universe). The classic text on early universe theory and the thermal history.
