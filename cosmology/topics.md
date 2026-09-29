@@ -103,12 +103,12 @@ Ten sessions, ten subjects, one subject per session. A bounded paper set for eac
 
 | | | |
 |---|---|---|
-| 1 | Photons | FIRAS, and the spectral distortions nobody has looked for |
-| 2 | Baryons | $\Omega_b$ from two independent routes; the lithium problem |
-| 3 | Neutrinos | $N_{\rm eff}$; the mass sum, where cosmology meets oscillations |
-| 4 | Dark matter | The WIMP argument, and what direct detection has done to it |
-| 5 | Dark energy | $w$, and what is being assumed to measure it |
-| 6 | Initial conditions | Seeds from inflation; what the data constrains |
+| 1 | Photons | The spectrum, recombination, and the polarised sky |
+| 2 | Baryons | Two routes to $\Omega_b$; the lithium problem; the cold gas; reionisation |
+| 3 | Neutrinos | How many; the mass from oscillations, from tritium, and from structure |
+| 4 | Dark matter | Cold or warm; the WIMP; how light it can be; whether it interacts with itself |
+| 5 | Dark energy | Geometry from supernovae and BAO; dynamics from RSD and ISW |
+| 6 | Initial conditions | Primordial spectra, the transfer function, $P(k)$, non-Gaussianity |
 
 **Current and future probes.**
 
@@ -119,7 +119,7 @@ Ten sessions, ten subjects, one subject per session. A bounded paper set for eac
 | 9 | LVK, LISA, PTA | Strain: sirens without a ladder, and backgrounds as a thermometer |
 | 10 | SPHEREx | The statistics of the field itself |
 
-Each session builds a map on the blackboard in four segments: the claim, the measurement, the assumptions, and the threat. See the [syllabus](syllabus.html#weeks-79-and-1213-knowledge-maps) for how these work.
+Each constituent session maps four things we still want to know about that subject. Each probe session follows an instrument from what it records to what it can settle. See the [syllabus](syllabus.html#weeks-79-and-1213-knowledge-maps) for how these work.
 
 ## Weeks 10–11: Project clinic and prototype
 
@@ -127,7 +127,7 @@ The instructor is away. Meetings continue on the normal schedule with the TA mod
 
 ## Weeks 14–15: Capstone symposium
 
-Four sessions, one talk each. Fifteen minutes of talk, then ten of questions.
+Four sessions, three talks each. Fifteen minutes of talk, then ten of questions.
 
 ### Objectives
 

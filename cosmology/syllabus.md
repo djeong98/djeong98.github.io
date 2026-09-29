@@ -256,12 +256,12 @@ Three paper summaries are not a map. What you want is the structure of the subje
 
 | | | |
 |---|---|---|
-| 1 | Photons | FIRAS, and the spectral distortions nobody has looked for |
-| 2 | Baryons | $\Omega_b$ from two independent routes; the lithium problem |
-| 3 | Neutrinos | $N_{\rm eff}$; the mass sum, where cosmology meets oscillations |
-| 4 | Dark matter | The WIMP argument, and what direct detection has done to it |
-| 5 | Dark energy | $w$, and what is being assumed to measure it |
-| 6 | Initial conditions | Seeds from inflation; what the data constrains |
+| 1 | Photons | The spectrum, recombination, and the polarised sky |
+| 2 | Baryons | Two routes to $\Omega_b$; the lithium problem; the cold gas; reionisation |
+| 3 | Neutrinos | How many; the mass from oscillations, from tritium, and from structure |
+| 4 | Dark matter | Cold or warm; the WIMP; how light it can be; whether it interacts with itself |
+| 5 | Dark energy | Geometry from supernovae and BAO; dynamics from RSD and ISW |
+| 6 | Initial conditions | Primordial spectra, the transfer function, $P(k)$, non-Gaussianity |
 
 *Weeks 12–13. Current and future probes.*
 
@@ -272,7 +272,7 @@ Three paper summaries are not a map. What you want is the structure of the subje
 | 9 | LVK, LISA, PTA | Strain: sirens without a ladder, and backgrounds as a thermometer |
 | 10 | SPHEREx | The statistics of the field itself |
 
-The first block is ordered by decreasing knowledge, so the sessions open progressively: by week 9 you are in territory nobody has settled. Each subject there ends with a physical claim and the measurement standing behind it. The second block is what will sharpen those claims or break them, and it closes where the first block ended, on the initial conditions.
+The first block is ordered by decreasing knowledge, so the sessions open progressively: by week 9 you are in territory nobody has settled. Each subject there is mapped by the questions still open about it. The second block is the instruments built to answer them, and it closes where the first block ended, on the initial conditions.
 
 Approving a question takes a round trip, and I leave at the end of week 9, so the exchange happens inside it. You submit the corner you are working in by noon on the Friday of week 8, I reply to each of you in writing before the Tuesday of week 9, and the revised question is due that Thursday at noon. I approve it in writing before I leave. None of this uses class time.
 
@@ -280,26 +280,19 @@ Your project topic need not come from this list, and the four subjects of weeks 
 
 ### The four segments
 
-The board accumulates into a map, and I photograph it at the end and post it to Canvas; that photograph is the map, and there is no other copy of it. What the four segments are depends on the block. A constituent is something the universe contains, and the map asks what we claim about it. A probe is an instrument for making such claims, and the map asks what it can settle.
+The board accumulates into a map, and I photograph it at the end and post it to Canvas; that photograph is the map, and there is no other copy of it. What the four segments are depends on the block. A constituent is something the universe contains, and the map asks what we still want to know about it. A probe is an instrument for finding out, and the map asks what it can settle.
 
 #### Weeks 7–9: constituents
 
-Segment 1 writes the claim at the centre; segment 2 draws the arrows from what was measured to what was inferred; segment 3 marks which of those arrows are contested; segment 4 marks what would cut them.
+Each subject is mapped by four things we still want to know about it. For baryons: why lithium disagrees when deuterium agrees, how cold the gas became, and how and when it was ionised again. For neutrinos: how many there are, and what their masses are, pursued three ways that are close to disagreeing. The four for each subject are on that week's sheet, and the project you choose in week 9 can start from any of them.
 
-1. **The claim.** What does this subject assert about the universe, stated as a physical proposition that could be false. A number stands behind it; say what the number is a statement about and what its precision buys.
+Within any segment, four questions keep the board honest: what is claimed, what was measured, what has to be assumed, and what would overturn it. They are not the headings. They are what the floor asks.
 
-    Reporting $\Omega_{\rm dm}h^2 = 0.120 \pm 0.001$ is reporting a number, and any AI will do it faster than you. The claim is that the universe contains something that clusters and does not otherwise interact, that it was already non-relativistic when the modes we observe entered the horizon, and that nothing in the standard model does this. The number says how firmly.
-2. **The measurement.** What was physically measured to obtain that number. Where does raw data end and modelling begin.
-3. **The assumptions.** What must be true for that inference to hold, and who has questioned each one.
-4. **The threat.** What would falsify the claim, and what is the strongest current challenge to it.
-
-Segment 3 cannot be done without segment 2, and segment 4 cannot be done without segment 3. Separating claim from measurement from assumption is most of what it takes to read an observational paper.
-
-For a subject that is largely settled, segment 4 asks where the settling stops and what depends on that boundary. Finding the frontier of a solved field is harder than finding the controversy in a contested one, and most real research gaps live there.
+The first is the one most often answered with a number. Reporting $\Omega_{\rm dm}h^2 = 0.120 \pm 0.001$ is reporting a number, and any AI will do it faster than you. The claim is that the universe contains something that clusters and does not otherwise interact, that it was already non-relativistic when the modes we observe entered the horizon, and that nothing in the standard model does this. The number says how firmly.
 
 #### Weeks 12–13: probes
 
-An instrument makes no claim about the universe, so the constituent segments do not apply to it. The map runs forward instead: from what the detector records, through the modelling, to the number, and out to everything the same data turns out to be good for.
+An instrument makes no claim about the universe, so its map runs differently, forward: from what the detector records, through the modelling, to the number, and out to everything the same data turns out to be good for.
 
 1. **The purpose.** What was it built to measure. What the instrument physically records, what quantity that is a proxy for, and the distance between the two.
 
