@@ -67,8 +67,9 @@
 <h3 id="segment-4-the-sky">Segment 4: The sky</h3>
 <p>Stack the Planck 2018 temperature and polarisation maps around temperature extrema, following Komatsu et al. (2011):</p>
 <ul>
-<li>Smooth the maps with a 0.5° Gaussian, and state whether you took 0.5° as the FWHM or as <span class="math inline">\(\sigma\)</span>. Mask the Galaxy.</li>
-<li>Find the local maxima and minima of the smoothed temperature map, and select the 20,000 hottest and 20,000 coldest.</li>
+<li>State which Planck map you used and why, and which mask; the mask has to remove the Galaxy and the point sources.</li>
+<li>Smooth the maps with a 0.5° Gaussian, and state whether you took 0.5° as the FWHM or as <span class="math inline">\(\sigma\)</span>.</li>
+<li>Find all local maxima above the mean and all local minima below it in the smoothed, masked temperature map. Report how many of each you found.</li>
 <li>In a 5° × 5° patch around each, compute <span class="math inline">\(T\)</span> and the radial Stokes parameters</li>
 </ul>
 <p><span class="math display">\[ Q_r(\boldsymbol{\theta}) = -Q(\boldsymbol{\theta})\cos 2\phi - U(\boldsymbol{\theta})\sin 2\phi, \qquad U_r(\boldsymbol{\theta}) = Q(\boldsymbol{\theta})\sin 2\phi - U(\boldsymbol{\theta})\cos 2\phi, \]</span></p>
