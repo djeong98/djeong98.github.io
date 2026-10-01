@@ -25,7 +25,7 @@ The notes exist, so reproducing them is not the work. Reading them is, and then 
 
 **One thing to settle at the outset.** Cosmology has a short list of very well measured numbers and it is easy to mistake them for the subject. Consider what the precision is hiding.
 
-We know the dark matter density to a per cent and we do not know what dark matter is. We know the dark energy density better than that and have no account of it whatsoever. We knew the baryon density to a per cent for twenty years while being unable to say where most of the baryons were, and that accounting closed only recently. And "the CMB is a blackbody" is a statement about a bound, measured in 1990, not improved since, and sitting three orders of magnitude above the distortion $\Lambda$CDM predicts. No mission since has gone looking.
+We know the dark matter density to a percent and we do not know what dark matter is. We know the dark energy density better than that and have no account of it whatsoever. We knew the baryon density to a percent for twenty years while being unable to say where most of the baryons were, and that accounting closed only recently. And "the CMB is a blackbody" is a statement about a bound, measured in 1990, not improved since, and sitting three orders of magnitude above the distortion $\Lambda$CDM predicts. No mission since has gone looking.
 
 Each of these numbers is a statement about what the universe contains or how it began. Measuring them this accurately has done nothing to say what dark matter or dark energy is, and those two questions remain among the hardest in modern physics. Precision and ignorance sit together here. A parameter carried without its physical content is not knowledge of anything, and it is the part of the work an AI already does better than you.
 
@@ -33,7 +33,7 @@ Each of these numbers is a statement about what the universe contains or how it 
 
 My greatest aim for the term is that you leave a productive scientific commander of the AI army.
 
-The figure is exact, which is why I use it. An army is fast, tireless and obedient, and it has no opinion whatever about whether the objective is worth taking. Choosing the objective, reading the ground, and recognising a confident report from the field as wrong are the commander's work, and none of it gets easier as the army grows. It becomes the only part that matters.
+The figure is exact, which is why I use it. An army is fast, tireless and obedient, and it has no opinion whatever about whether the objective is worth taking. Choosing the objective, reading the ground, and recognizing a confident report from the field as wrong are the commander's work, and none of it gets easier as the army grows. It becomes the only part that matters.
 
 ### On being wrong in this room
 
@@ -60,7 +60,7 @@ By the end of the term you can:
 
 Fifteen weeks produce a student who can begin an independent scientific investigation, not a finished researcher.
 
-A specific list of what you should be able to do, organised by topic, is on the [Topics and Objectives](topics.html) page.
+A specific list of what you should be able to do, organized by topic, is on the [Topics and Objectives](topics.html) page.
 
 
 
@@ -256,8 +256,8 @@ Three paper summaries are not a map. What you want is the structure of the subje
 
 | | | |
 |---|---|---|
-| 1 | Photons | The spectrum, recombination, and the polarised sky |
-| 2 | Baryons | Two routes to $\Omega_b$; the lithium problem; the cold gas; reionisation |
+| 1 | Photons | The spectrum, recombination, and the polarized sky |
+| 2 | Baryons | Two routes to $\Omega_b$; the lithium problem; the cold gas; reionization |
 | 3 | Neutrinos | How many; the mass from oscillations, from tritium, and from structure |
 | 4 | Dark matter | Cold or warm; the WIMP; how light it can be; whether it interacts with itself |
 | 5 | Dark energy | Geometry from supernovae and BAO; dynamics from RSD and ISW |
@@ -276,7 +276,7 @@ The first block is ordered by decreasing knowledge, so the sessions open progres
 
 Approving a question takes a round trip, and I leave at the end of week 9, so the exchange happens inside it. You submit the corner you are working in by noon on the Friday of week 8, I reply to each of you in writing before the Tuesday of week 9, and the revised question is due that Thursday at noon. I approve it in writing before I leave. None of this uses class time.
 
-Your project topic need not come from this list, and the four subjects of weeks 12–13 are not offered as candidates. The list exists to give you a field to practise on, not to constrain what you work on.
+Your project topic need not come from this list, and the four subjects of weeks 12–13 are not offered as candidates. The list exists to give you a field to practice on, not to constrain what you work on.
 
 ### The four segments
 
@@ -284,7 +284,7 @@ The board accumulates into a map, and I photograph it at the end and post it to 
 
 #### Weeks 7–9: constituents
 
-Each subject is mapped by four things we still want to know about it. For baryons: why lithium disagrees when deuterium agrees, how cold the gas became, and how and when it was ionised again. For neutrinos: how many there are, and what their masses are, pursued three ways that are close to disagreeing. The four for each subject are on that week's sheet, and the project you choose in week 9 can start from any of them.
+Each subject is mapped by four things we still want to know about it. For baryons: why lithium disagrees when deuterium agrees, how cold the gas became, and how and when it was ionized again. For neutrinos: how many there are, and what their masses are, pursued three ways that are close to disagreeing. The four for each subject are on that week's sheet, and the project you choose in week 9 can start from any of them.
 
 Within any segment, four questions keep the board honest: what is claimed, what was measured, what has to be assumed, and what would overturn it. They are not the headings. They are what the floor asks.
 
@@ -292,7 +292,7 @@ The first is the one most often answered with a number. Reporting $\Omega_{\rm d
 
 #### Weeks 12–13: probes
 
-An instrument makes no claim about the universe, so its map runs differently, forward: from what the detector records, through the modelling, to the number, and out to everything the same data turns out to be good for.
+An instrument makes no claim about the universe, so its map runs differently, forward: from what the detector records, through the modeling, to the number, and out to everything the same data turns out to be good for.
 
 1. **The purpose.** What was it built to measure. What the instrument physically records, what quantity that is a proxy for, and the distance between the two.
 
@@ -325,7 +325,7 @@ The failure mode of this phase is not error but fabrication. AI produces fluent 
 
 The instructor is away. Class meetings continue on the normal schedule, run by the students with the TA moderating. You arrive with the research question approved at the end of week 9 and you leave with a prototype.
 
-**Clinic sessions (4 meetings).** The class divides across each pair of meetings, so everyone is on the board twice. In week 10 you put up your question and the papers you found, and the room builds the plan with you: which part of this can be finished in two weeks. In week 11 you show what the plan turned into, what the prototype does, and what it does not yet do. The format is the one practised for nine weeks and it runs without the instructor.
+**Clinic sessions (4 meetings).** The class divides across each pair of meetings, so everyone is on the board twice. In week 10 you put up your question and the papers you found, and the room builds the plan with you: which part of this can be finished in two weeks. In week 11 you show what the plan turned into, what the prototype does, and what it does not yet do. The format is the one practiced for nine weeks and it runs without the instructor.
 
 **Weekly progress report to the TA**, who uses AI to triage completeness, conceptual problems, unstated assumptions, questionable claims, and next steps, and returns written feedback.
 
@@ -473,7 +473,7 @@ Choose by your background and your taste. The following are all credible.
 
 ### Classics
 
-**Principles of Physical Cosmology** (P. J. E. Peebles) · [PSU Libraries](https://catalog.libraries.psu.edu/catalog?search_field=all_fields&q=Peebles+Principles+of+Physical+Cosmology). The classic. The classical cosmological tests are explored particularly well, and the later sections are organised by subject so you can move between them.
+**Principles of Physical Cosmology** (P. J. E. Peebles) · [PSU Libraries](https://catalog.libraries.psu.edu/catalog?search_field=all_fields&q=Peebles+Principles+of+Physical+Cosmology). The classic. The classical cosmological tests are explored particularly well, and the later sections are organized by subject so you can move between them.
 
 **Cosmological Physics** (J. Peacock) · [PSU Libraries](https://catalog.libraries.psu.edu/catalog?search_field=all_fields&q=Peacock+Cosmological+Physics). A good reference for the wider subject, including AGN and galaxy formation.
 

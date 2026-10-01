@@ -103,8 +103,8 @@ Ten sessions, ten subjects, one subject per session. A bounded paper set for eac
 
 | | | |
 |---|---|---|
-| 1 | Photons | The spectrum, recombination, and the polarised sky |
-| 2 | Baryons | Two routes to $\Omega_b$; the lithium problem; the cold gas; reionisation |
+| 1 | Photons | The spectrum, recombination, and the polarized sky |
+| 2 | Baryons | Two routes to $\Omega_b$; the lithium problem; the cold gas; reionization |
 | 3 | Neutrinos | How many; the mass from oscillations, from tritium, and from structure |
 | 4 | Dark matter | Cold or warm; the WIMP; how light it can be; whether it interacts with itself |
 | 5 | Dark energy | Geometry from supernovae and BAO; dynamics from RSD and ISW |
