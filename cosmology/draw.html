@@ -105,7 +105,7 @@ textarea{width:100%;min-height:180px;font-family:ui-monospace,SFMono-Regular,Men
 
 <main>
   <h1>The draw</h1>
-  <p class="sub">Four names, one to each problem. Independent every class.</p>
+  <p class="sub">Four names, one to each problem. Anyone can be drawn; those drawn less are drawn more often.</p>
 
   <div class="stage">
     <div class="slots" id="slots"></div>
@@ -137,12 +137,13 @@ textarea{width:100%;min-height:180px;font-family:ui-monospace,SFMono-Regular,Men
         <div class="record" id="record" style="margin-top:.7rem">Nothing drawn yet.</div>
         <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem">
           <button id="copyBtn">Copy all</button>
+          <button id="undoBtn">Undo last draw</button>
           <button id="clearLogBtn">Clear log</button>
         </div>
       </details>
       <p class="hint" style="margin-top:.6rem">Kept closed so the log is not on screen when the draw is projected. Every draw is added and kept until you clear it. Tab separated, so it pastes straight into five columns.</p>
       <h2 style="margin-top:1.6rem">Times drawn</h2>
-      <p class="hint">Counts are shown beside each name. Pure random draws are uneven; this is only so you can see it, not so you can correct it.</p>
+      <p class="hint">Counts are shown beside each name, and the draw uses them: a name's weight is e<sup>−0.8n</sup> after n draws, so each draw multiplies the weight by 0.45. No weight reaches zero.</p>
       <button id="resetCountsBtn" style="margin-top:.8rem">Reset counts</button>
     </div>
   </div>
@@ -249,17 +250,39 @@ textarea{width:100%;min-height:180px;font-family:ui-monospace,SFMono-Regular,Men
     return a;
   }
 
+  // uniform in [0,1), crypto when available
+  function rand(){
+    if(window.crypto&&window.crypto.getRandomValues){
+      var r=new Uint32Array(1); window.crypto.getRandomValues(r); return r[0]/4294967296;
+    }
+    return Math.random();
+  }
+
+  // Weighted draw without replacement. Weight exp(-ALPHA*count):
+  // each earlier draw multiplies the weight by 0.45; no weight reaches zero.
+  var ALPHA=0.8;
+  function weightedPick(p,k){
+    var rest=shuffle(p), picks=[];
+    while(picks.length<k&&rest.length){
+      var w=rest.map(function(n){return Math.exp(-ALPHA*(counts[n]||0));});
+      var tot=w.reduce(function(a,b){return a+b;},0), u=rand()*tot, i=0;
+      while(i<rest.length-1&&u>=w[i]){ u-=w[i]; i++; }
+      picks.push(rest.splice(i,1)[0]);
+    }
+    return picks;
+  }
+
   function draw(){
     var p=pool();
     if(!p.length) return;
-    var picks=shuffle(p).slice(0,Math.min(4,p.length));
+    var picks=weightedPick(p,Math.min(4,p.length));
     picks.forEach(function(n){ counts[n]=(counts[n]||0)+1; });
     save(); renderSlots(picks); renderRoster(); updateHint();
     var d=new Date(), pad=function(x){return (x<10?'0':'')+x;};
     var stamp=d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
     log.push(stamp+'\t'+picks.join('\t'));
     save(); renderLog();
-    noteEl.textContent='Drawn '+stamp+'. Every draw is independent of the last.';
+    noteEl.textContent='Drawn '+stamp+'.';
   }
 
   drawBtn.addEventListener('click',draw);
@@ -277,6 +300,14 @@ textarea{width:100%;min-height:180px;font-family:ui-monospace,SFMono-Regular,Men
     if(!log.length) return;
     if(!confirm('Clear the draw log? The counts beside each name are kept.')) return;
     log=[]; save(); renderLog();
+  });
+  document.getElementById('undoBtn').addEventListener('click',function(){
+    if(!log.length) return;
+    var row=log[log.length-1].split('\t');
+    if(!confirm('Remove the draw of '+row[0]+' and take one off each of its four counts?')) return;
+    row.slice(1).forEach(function(n){ if(counts[n]) counts[n]--; });
+    log.pop(); save(); renderLog(); renderRoster(); renderSlots(null);
+    noteEl.textContent='Draw of '+row[0]+' removed.';
   });
   document.getElementById('copyBtn').addEventListener('click',function(){
     var t=log.join('\n');
