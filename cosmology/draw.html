@@ -113,6 +113,11 @@ textarea{width:100%;min-height:180px;font-family:ui-monospace,SFMono-Regular,Men
   </div>
 
   <div class="controls">
+    <select id="which" style="font-family:var(--sans);font-size:.92rem;padding:.6rem .7rem;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)">
+      <option value="0,1,2,3">Problems 1 to 4</option>
+      <option value="0,1">Problems 1 and 2</option>
+      <option value="2,3">Problems 3 and 4</option>
+    </select>
     <button class="primary" id="drawBtn">Draw</button>
     <button id="clearBtn">Clear</button>
     <span class="hint" id="hint"></span>
@@ -185,16 +190,23 @@ textarea{width:100%;min-height:180px;font-family:ui-monospace,SFMono-Regular,Men
       noteEl=document.getElementById('stageNote'),
       drawBtn=document.getElementById('drawBtn');
 
+  var whichEl=document.getElementById('which');
+  try{ var w0=localStorage.getItem('a545.which'); if(w0) whichEl.value=w0; }catch(e){}
+  whichEl.addEventListener('change',function(){
+    try{ localStorage.setItem('a545.which',whichEl.value); }catch(e){} renderSlots(null); });
+  function slotsWanted(){ return whichEl.value.split(',').map(Number); }
   function renderSlots(picks){
     slotsEl.innerHTML='';
-    for(var i=0;i<4;i++){
+    var idx=slotsWanted();
+    slotsEl.style.gridTemplateColumns='repeat('+idx.length+',1fr)';
+    idx.forEach(function(i){
       var p=picks&&picks[i];
       var d=document.createElement('div');
       d.className='slot'+(p?'':' empty');
       d.innerHTML='<div class="q">Problem '+(i+1)+'</div><div class="who">'+
                   (p?escape_(p):'—')+'</div>';
       slotsEl.appendChild(d);
-    }
+    });
   }
   function renderLog(){
     recEl.textContent = log.length ? log.join('\n') : 'Nothing drawn yet.';
@@ -275,8 +287,9 @@ textarea{width:100%;min-height:180px;font-family:ui-monospace,SFMono-Regular,Men
   function draw(){
     var p=pool();
     if(!p.length) return;
-    var picks=weightedPick(p,Math.min(4,p.length));
-    picks.forEach(function(n){ counts[n]=(counts[n]||0)+1; });
+    var idx=slotsWanted(), got=weightedPick(p,Math.min(idx.length,p.length));
+    var picks=['','','',''];                       // four columns in the log, blanks for problems not drawn
+    got.forEach(function(n,k){ picks[idx[k]]=n; counts[n]=(counts[n]||0)+1; });
     save(); renderSlots(picks); renderRoster(); updateHint();
     var d=new Date(), pad=function(x){return (x<10?'0':'')+x;};
     var stamp=d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
@@ -304,8 +317,8 @@ textarea{width:100%;min-height:180px;font-family:ui-monospace,SFMono-Regular,Men
   document.getElementById('undoBtn').addEventListener('click',function(){
     if(!log.length) return;
     var row=log[log.length-1].split('\t');
-    if(!confirm('Remove the draw of '+row[0]+' and take one off each of its four counts?')) return;
-    row.slice(1).forEach(function(n){ if(counts[n]) counts[n]--; });
+    if(!confirm('Remove the draw of '+row[0]+' and take one off the count of each name in it?')) return;
+    row.slice(1).forEach(function(n){ if(n&&counts[n]) counts[n]--; });
     log.pop(); save(); renderLog(); renderRoster(); renderSlots(null);
     noteEl.textContent='Draw of '+row[0]+' removed.';
   });
