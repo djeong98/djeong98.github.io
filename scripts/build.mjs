@@ -53,14 +53,9 @@ function cleanClasses(html) {
     .replaceAll("ASTRO545: Cosmology", "ASTRO/PHYS 545: Cosmology");
 }
 
-const manualPublications = [
-  `[118] Tristan S. Weaver, David Radice, <strong>Donghui Jeong</strong>, and Victor Liu<br />
-<em>Gravitational Wave Modeling of White-Dwarf–Compact-Object Binaries and Observational Outlook</em><br />
-<span class="publication-status">2026, arXiv preprint</span> <a href="https://arxiv.org/abs/2607.24951" target="_blank" rel="noopener">[arXiv:2607.24951]</a>`,
-  `[116] Jeongin Moon, Eiichiro Komatsu, Robin Ciardullo, Olivia Curtis, Dustin Davis, Daniel J. Farrow, Karl Gebhardt, Caryl Gronwall, Laura Herold, Gary J. Hill, <strong>Donghui Jeong</strong>, Chenxu Liu, Maja Lujan Niemeyer, Erin Mentuch Cooper, Shiro Mukae, Shun Saito, Ariel G. Sánchez, and Donald P. Schneider<br />
-<em>HETDEX [O II] galaxies at z ≤ 0.48: Volume-limited samples and their power spectra</em><br />
-<span class="publication-status">2026, arXiv preprint</span> <a href="https://arxiv.org/abs/2607.08453" target="_blank" rel="noopener">[arXiv:2607.08453]</a>`,
-];
+const { groups: publicationGroups } = JSON.parse(
+  await readFile(new URL("../content/publications.json", import.meta.url), "utf8"),
+);
 
 function header(active) {
   const nav = navItems
@@ -144,18 +139,7 @@ function extractPublications() {
   const html = clean(bySlug.publications);
   const paragraphs = [...html.matchAll(/<p>([\s\S]*?)<\/p>/g)].map((match) => match[1]);
   const firstEssay = paragraphs.findIndex((p) => /semi-Public article/i.test(p));
-  const importedItems = paragraphs
-    .slice(1, firstEssay)
-    .filter((p) => /^\s*\[\d+\]/.test(p));
-  const orderedItems = [
-    manualPublications[0],
-    importedItems[0],
-    manualPublications[1],
-    ...importedItems.slice(1),
-  ];
-  const journalItems = orderedItems.map((item, index) =>
-    item.replace(/^\s*\[\d+\]/, `[${orderedItems.length - index}]`),
-  );
+  const journalItems = publicationGroups.flatMap((group) => group.items);
   const essays = paragraphs.slice(firstEssay);
 
   return { journalItems, essays };
@@ -266,12 +250,12 @@ function researchPaper([tag, paperYear, title, arxiv]) {
 }
 
 function publicationCard(item, featured = false) {
-  const number = item.match(/^\s*\[(\d+)\]/)?.[1] ?? "";
-  const itemYear = item.match(/\b(19|20)\d{2}\b/)?.[0] ?? "";
-  const cleaned = item.replace(/^\s*\[\d+\]\s*/, "");
-  const title = cleaned.match(/<em>([\s\S]*?)<\/em>/)?.[1] ?? "Publication";
-  const beforeTitle = cleaned.split("<br />")[0];
-  const afterTitle = cleaned.split(/<\/em><br \/>/)[1] ?? "";
+  const { number, year: itemYear, authors: beforeTitle, title } = item;
+  const citation = item.journalUrl
+    ? `<a href="${item.journalUrl}" target="_blank" rel="noopener">${item.citation}</a>`
+    : `<span class="publication-status">${item.citation}</span>`;
+  const afterTitle = `${citation} <a href="https://arxiv.org/abs/${item.arxiv}" target="_blank" rel="noopener">[arXiv:${item.arxiv}]</a>`;
+  const cleaned = `${beforeTitle}<br />\n<em>${title}</em><br />\n${afterTitle}`;
 
   if (featured) {
     return `<article class="featured-paper">
@@ -547,7 +531,7 @@ const resume = layout({
 
 const publications = layout({
   title: "Publications",
-  description: `A complete list of ${journalItems.length} refereed publications by Donghui Jeong.`,
+  description: `${journalItems.length} publications, in-press papers, preprints, and white papers by Donghui Jeong.`,
   active: "publications",
   bodyClass: "publications-page",
   body: `
@@ -556,7 +540,7 @@ const publications = layout({
       <div class="page-hero-inner">
         <p class="eyebrow light"><span></span> Research archive</p>
         <h1>Exploring the cosmos<br><em>through theory and data.</em></h1>
-        <p>Refereed journal articles spanning cosmology, large-scale structure, galaxy surveys, dark matter, and gravitational waves.</p>
+        <p>Journal articles, in-press papers, preprints, and white papers spanning cosmology, large-scale structure, galaxy surveys, dark matter, and gravitational waves.</p>
       </div>
     </section>
     <section class="publications-content section">
@@ -570,7 +554,7 @@ const publications = layout({
           <span class="sr-only">Filter by year</span>
           <select id="publication-year">
             <option value="">All years</option>
-            ${[...new Set(journalItems.map((item) => item.match(/\b(19|20)\d{2}\b/)?.[0]).filter(Boolean))]
+            ${[...new Set(journalItems.map((item) => item.year))].sort((a, b) => b - a)
               .map((itemYear) => `<option value="${itemYear}">${itemYear}</option>`)
               .join("")}
           </select>
@@ -578,7 +562,10 @@ const publications = layout({
         <p class="result-count" aria-live="polite"><strong id="visible-count">${journalItems.length}</strong> papers</p>
       </div>
       <div class="publication-list" id="publication-list">
-        ${journalItems.map((item) => publicationCard(item)).join("\n")}
+        ${publicationGroups.map((group) => `<section class="publication-group" aria-labelledby="${group.id}-heading">
+          <h2 id="${group.id}-heading">${group.name} <span>${group.items.length} ${group.items.length === 1 ? "paper" : "papers"}</span></h2>
+          ${group.items.map((item) => publicationCard(item)).join("\n")}
+        </section>`).join("\n")}
       </div>
       <p class="empty-state" id="empty-state" hidden>No publications match that search.</p>
       <section class="essays">
@@ -656,13 +643,12 @@ const documents = layout({
   </main>`,
 });
 
-await Promise.all([
-  writeFile(new URL("../index.html", import.meta.url), home),
-  writeFile(new URL("../research.html", import.meta.url), research),
-  writeFile(new URL("../resume.html", import.meta.url), resume),
-  writeFile(new URL("../publications.html", import.meta.url), publications),
-  writeFile(new URL("../teaching.html", import.meta.url), teaching),
-  writeFile(new URL("../documents.html", import.meta.url), documents),
-]);
+const outputPages = process.argv.includes("--publications-only")
+  ? [["publications.html", publications]]
+  : [["index.html", home], ["research.html", research], ["resume.html", resume],
+     ["publications.html", publications], ["teaching.html", teaching], ["documents.html", documents]];
+await Promise.all(outputPages.map(([file, html]) =>
+  writeFile(new URL(`../${file}`, import.meta.url), html),
+));
 
-console.log(`Built 6 pages with ${journalItems.length} publications.`);
+console.log(`Built ${outputPages.length} pages with ${journalItems.length} publications.`);

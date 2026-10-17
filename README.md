@@ -12,6 +12,12 @@ Then open `http://localhost:8000`.
 
 ## Refresh migrated content
 
+The publication list is maintained in `content/publications.json`, in the same section order and numbering as the CV. Each entry has an explicit year, so the year filter does not mistake journal identifiers or page numbers for years. To rebuild only the publications page after updating this file:
+
+```bash
+node scripts/build.mjs --publications-only
+```
+
 The snapshot imported from WordPress lives in `content/wordpress-pages.json`. After replacing that file with a newer WordPress REST API export, rebuild the HTML pages with:
 
 ```bash

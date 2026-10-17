@@ -46,6 +46,7 @@ if ("IntersectionObserver" in window) {
 const publicationSearch = document.querySelector("#publication-search");
 const publicationYear = document.querySelector("#publication-year");
 const publicationItems = [...document.querySelectorAll(".publication")];
+const publicationGroups = [...document.querySelectorAll(".publication-group")];
 const visibleCount = document.querySelector("#visible-count");
 const emptyState = document.querySelector("#empty-state");
 
@@ -60,6 +61,12 @@ function filterPublications() {
     const visible = matchesQuery && matchesYear;
     publication.hidden = !visible;
     count += Number(visible);
+  });
+
+  publicationGroups.forEach((group) => {
+    const groupCount = group.querySelectorAll(".publication:not([hidden])").length;
+    group.hidden = groupCount === 0;
+    group.querySelector("h2 span").textContent = `${groupCount} ${groupCount === 1 ? "paper" : "papers"}`;
   });
 
   if (visibleCount) visibleCount.textContent = String(count);

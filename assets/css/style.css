@@ -1334,6 +1334,28 @@ select {
   border-top: 1px solid var(--line);
 }
 
+.publication-group h2 {
+  margin: 40px 12px 0;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 28px;
+  font-weight: 500;
+}
+
+.publication-group h2 span {
+  margin-left: 12px;
+  color: var(--muted);
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.publication-group[hidden] {
+  display: none;
+}
+
 .publication {
   padding: 28px 12px;
   display: grid;
