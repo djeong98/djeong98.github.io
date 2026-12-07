@@ -3,7 +3,8 @@
 - `cv_djeong.tex`: CV 원본. 2026년 10월판에서 출판 목록만 갱신했다.
 - `djeong_publist.bib`: CV의 논문 123편을 추출한 BibTeX. 강연·교육·경력은 포함하지 않는다.
 - `../content/publications.json`: 홈페이지 출판 목록. CV와 같은 분류·순서·번호를 사용한다.
-- `../res.cls`: CV의 LaTeX 클래스. 저장소 루트에서 컴파일한다.
+- `res.cls`: CV의 LaTeX 클래스. `CVbib/`에서 컴파일한다.
+- `cv_djeong.pdf`: 컴파일한 CV PDF.
 
 기존처럼 Preprint, In Press, Published 순서를 사용하며, 비어 있는 구분은 표시하지 않는다.
 각 구분 안에서는 최신 날짜가 먼저 나오고, 전체 번호는 123부터 1까지 내려간다.
