@@ -146,6 +146,9 @@ function extractPublications() {
 }
 
 const { journalItems, essays } = extractPublications();
+const recentPublications = [...journalItems].sort((a, b) =>
+  (b.date ?? `${b.year}-01-01`).localeCompare(a.date ?? `${a.year}-01-01`),
+);
 
 const researchAreas = [
   {
@@ -389,7 +392,7 @@ const home = layout({
         <a class="inline-link reveal" href="publications.html">View all ${journalItems.length} papers ${icon("arrow")}</a>
       </div>
       <div class="featured-papers reveal">
-        ${journalItems.slice(0, 4).map((item) => publicationCard(item, true)).join("\n")}
+        ${recentPublications.slice(0, 4).map((item) => publicationCard(item, true)).join("\n")}
       </div>
     </section>
 
@@ -645,6 +648,8 @@ const documents = layout({
 
 const outputPages = process.argv.includes("--publications-only")
   ? [["publications.html", publications]]
+  : process.argv.includes("--publication-pages")
+  ? [["index.html", home], ["research.html", research], ["publications.html", publications]]
   : [["index.html", home], ["research.html", research], ["resume.html", resume],
      ["publications.html", publications], ["teaching.html", teaching], ["documents.html", documents]];
 await Promise.all(outputPages.map(([file, html]) =>

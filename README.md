@@ -18,6 +18,21 @@ The publication list is maintained in `content/publications.json`, in the same s
 node scripts/build.mjs --publications-only
 ```
 
+The CV source and personal BibTeX bibliography are in `CVbib/`; see
+[`CVbib/README.md`](CVbib/README.md) for the update procedure and verification notes.
+After changing publication data, also refresh the homepage's recent papers and the
+research page's paper count:
+
+```bash
+python3 scripts/export-publist.py
+node scripts/build.mjs --publication-pages
+```
+
+The list retains the CV's section order, newest first within each section, with
+continuous descending numbering. The homepage's recent-paper cards use the
+optional ISO `date` field (publication date, or submission date for preprints);
+include it when adding a recent paper. Undated entries fall back to their year.
+
 The snapshot imported from WordPress lives in `content/wordpress-pages.json`. After replacing that file with a newer WordPress REST API export, rebuild the HTML pages with:
 
 ```bash

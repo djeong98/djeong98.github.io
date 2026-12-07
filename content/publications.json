@@ -1,21 +1,22 @@
 {
-  "updated": "2026-10-16",
+  "updated": "2026-12-07",
   "groups": [
     {
       "name": "Preprint",
       "id": "preprint",
       "items": [
         {
-          "number": 121,
+          "number": 123,
           "year": 2026,
-          "arxiv": "2607.24951",
-          "authors": "Tristan S. Weaver, David Radice, <strong>Donghui Jeong</strong>, Victor Liu",
-          "title": "Gravitational Wave Modeling of White-Dwarf–Compact-Object Binaries and Observational Outlook",
-          "citation": "2026, Submitted to PRD",
-          "journalUrl": ""
+          "arxiv": "2610.29591",
+          "authors": "Jeongin Moon, Eiichiro Komatsu, Robin Ciardullo, Daniel J. Farrow, Karl Gebhardt, Caryl Gronwall, Gary J. Hill, <strong>Donghui Jeong</strong>, Erin Mentuch Cooper, Shun Saito, Ariel G. Sánchez, Donald P. Schneider",
+          "title": "HETDEX [OII] galaxies at <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>z</mi><mo>≤</mo><mn>0.48</mn></mrow><annotation encoding=\"application/x-tex\">z\\le0.48</annotation></semantics></math>: Growth of structures from power spectrum multipoles",
+          "citation": "2026, Preprint",
+          "journalUrl": "",
+          "date": "2026-10-21"
         },
         {
-          "number": 120,
+          "number": 122,
           "year": 2026,
           "arxiv": "2607.08453",
           "authors": "Jeongin Moon, Eiichiro Komatsu, Robin Ciardullo, Olivia Curtis, Dustin Davis, Daniel J. Farrow, Karl Gebhardt, Caryl Gronwall, Laura Herold, Gary J. Hill, <strong>Donghui Jeong</strong>, Chenxu Liu, Maja Lujan Niemeyer, Erin Mentuch Cooper, Shiro Mukae, Shun Saito, Ariel G. Sánchez, Donald P. Schneider",
@@ -24,7 +25,7 @@
           "journalUrl": ""
         },
         {
-          "number": 119,
+          "number": 121,
           "year": 2026,
           "arxiv": "2605.05444",
           "authors": "The LIGO Scientific Collaboration, the Virgo Collaboration, and the KAGRA Collaboration, J. Black, Sarah Shandera, and <strong>Donghui Jeong</strong>",
@@ -33,16 +34,7 @@
           "journalUrl": ""
         },
         {
-          "number": 118,
-          "year": 2025,
-          "arxiv": "2508.10278",
-          "authors": "Sarah Schon, Michael Ryan, John Blakely, Jeysen Flores-Velazquez, Sarah Shandera, and <strong>Donghui Jeong</strong>",
-          "title": "SHH method for SIDM: An SIDM-hydro hybrid method for simulating self-interacting dark matter",
-          "citation": "2025, Submitted to MNRAS",
-          "journalUrl": ""
-        },
-        {
-          "number": 117,
+          "number": 120,
           "year": 2019,
           "arxiv": "1903.04218",
           "authors": "J. Chluba, A. Kogut, S. P. Patil, M. H. Abitbol, N. Aghanim, Y. Ali-Haimoud, M. A. Amin, J. Aumont, N. Bartolo, K. Basu, E. S. Battistelli, R. Battye, D. Baumann, I. Ben-Dayan, B. Bolliet, J. R. Bond, F. R. Bouchet, C. P. Burgess, C. Burigana, C. T. Byrnes, G. Cabass, D. T. Chuss, S. Clesse, P. S. Cole, L. Dai, P. de Bernardis, J. Delabrouille, V. Desjacques, G. de Zotti, J. A. D. Diacoumis, E. Dimastrogiovanni, E. Di Valentino, J. Dunkley, R. Durrer, C. Dvorkin, J. Ellis, H. K. Eriksen, M. Fasiello, D. Fixsen, F. Finelli, R. Flauger, S. Galli, J. Garcia-Bellido, M. Gervasi, V. Gluscevic, D. Grin, L. Hart, C. Hernandez-Monteagudo, J. C. Hill, <strong>D. Jeong</strong>, B. R. Johnson, G. Lagache, E. Lee, A. Lewis, M. Liguori, M. Kamionkowski, R. Khatri, K. Kohri, E. Komatsu, K. E. Kunze, A. Mangilli, S. Masi, J. Mather, S. Matarrese, M. A. Miville-Deschenes, T. Montaruli, M. Munchmeyer, S. Mukherjee, T. Nakama, F. Nati, A. Ota, L. A. Page, E. Pajer, V. Poulin, A. Ravenni, C. Reichardt, M. Remazeilles, A. Rotti, J. A. Rubino-Martin, A. Sarkar, S. Sarkar, G. Savini, D. Scott, P. D. Serpico, J. Silk, T. Souradeep, D. N. Spergel, A. A. Starobinsky, R. Subrahmanyan, R. A. Sunyaev, E. Switzer, A. Tartari, H. Tashiro, R. Basu Thakur, T. Trombetti, B. Wallisch, B. D. Wandelt, I. K. Wehus, E. J. Wollack, M. Zaldarriaga, and M. Zannoni",
@@ -51,7 +43,7 @@
           "journalUrl": ""
         },
         {
-          "number": 116,
+          "number": 119,
           "year": 2014,
           "arxiv": "1412.4671",
           "authors": "Marcelo Alvarez, Tobias Baldauf, J. Richard Bond, Neal Dalal, Roland de Putter, Olivier Doré, Daniel Green, Chris Hirata, Zhiqi Huang, Dragan Huterer, <strong>Donghui Jeong</strong>, Matthew C. Johnson, Elisabeth Krause, Marilena Loverde, Joel Meyers, P. Daniel Meerburg, Leonardo Senatore, Sarah Shandera, Eva Silverstein, Anže Slosar, Kendrick Smith, Matias Zaldarriaga, Valentin Assassi, Jonathan Braden, Amir Hajian, Takeshi Kobayashi, George Stein, Alexander van Engelen",
@@ -60,7 +52,7 @@
           "journalUrl": ""
         },
         {
-          "number": 115,
+          "number": 118,
           "year": 2013,
           "arxiv": "1307.5051",
           "authors": "Xinghai Zhao, Yuexing Li, Sarah Shandera and <strong>Donghui Jeong</strong>",
@@ -69,7 +61,7 @@
           "journalUrl": ""
         },
         {
-          "number": 114,
+          "number": 117,
           "year": 2013,
           "arxiv": "1303.4722",
           "authors": "Brice Ménard, Ryan Scranton, Samuel Schmidt, Chris Morrison, <strong>Donghui Jeong</strong>, Tamas Budavari and Mubdi Rahman",
@@ -80,24 +72,49 @@
       ]
     },
     {
-      "name": "In Press",
-      "id": "in-press",
+      "name": "Published",
+      "id": "published",
       "items": [
         {
-          "number": 113,
+          "number": 116,
+          "year": 2026,
+          "arxiv": "2607.24951",
+          "authors": "Tristan S. Weaver, David Radice, <strong>Donghui Jeong</strong>, Victor Liu",
+          "title": "Gravitational Wave Modeling of White-Dwarf–Compact-Object Binaries and Observational Outlook",
+          "citation": "2026, PRD 114, 123023, 7 December",
+          "journalUrl": "https://doi.org/10.1103/djrj-n25x",
+          "date": "2026-12-07"
+        },
+        {
+          "number": 115,
+          "year": 2026,
+          "arxiv": "2611.33660",
+          "authors": "Yigon Kim, Ho Seong Hwang, Sungwook E. Hong, <strong>Donghui Jeong</strong>, Mingyeong Yang, Ji-hoon Kim",
+          "title": "Towards three-dimensional dark matter mapping in the extended solar neighbourhood with Gaia Data Release 3 and deep learning",
+          "citation": "2026, MNRAS stag2283, 27 November<br />(Accepted manuscript published online)",
+          "journalUrl": "https://doi.org/10.1093/mnras/stag2283",
+          "date": "2026-11-27"
+        },
+        {
+          "number": 114,
           "year": 2026,
           "arxiv": "2608.18334",
           "authors": "Gregory Lukens and <strong>Donghui Jeong</strong>",
           "title": "PowerFull: fast and accurate computation of the relativistic angular galaxy power spectrum including local primordial non-Gaussianity",
-          "citation": "2026, JCAP, in press",
-          "journalUrl": ""
-        }
-      ]
-    },
-    {
-      "name": "Published",
-      "id": "published",
-      "items": [
+          "citation": "2026, JCAP 11, 051, 17 November",
+          "journalUrl": "https://doi.org/10.1088/1475-7516/2026/11/051",
+          "date": "2026-11-17"
+        },
+        {
+          "number": 113,
+          "year": 2026,
+          "arxiv": "2508.10278",
+          "authors": "Sarah Schon, Michael Ryan, John Blakely, Jeysen Flores-Velazquez, Sarah Shandera, and <strong>Donghui Jeong</strong>",
+          "title": "An SIDM-hydro hybrid method for simulating self-interacting dark matter",
+          "citation": "2026, MNRAS 553(4), stag2149, 10 November",
+          "journalUrl": "https://doi.org/10.1093/mnras/stag2149",
+          "date": "2026-11-10"
+        },
         {
           "number": 112,
           "year": 2026,
